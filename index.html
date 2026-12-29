@@ -1,0 +1,3197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1115" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Personal Drape Studio & 16-Season Palette Passport</title>
+<style>
+    /* =====================================================================
+       100% OFFLINE AIR-GAPPED BUNDLED CSS (ZERO EXTERNAL CDN DEPENDENCIES)
+       ===================================================================== */
+    :root {
+      --background: #0f1115;
+      --card: #181b22;
+      --foreground: #f3f4f6;
+      --muted-foreground: #9ca3af;
+      --border: #2b303c;
+      --primary: #e11d48;
+      --primary-foreground: #ffffff;
+      --secondary: #252a36;
+      --secondary-foreground: #f3f4f6;
+    }
+    html.light-theme {
+      --background: #f8fafc;
+      --card: #ffffff;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --border: #cbd5e1;
+      --primary: #be123c;
+      --primary-foreground: #ffffff;
+      --secondary: #f1f5f9;
+      --secondary-foreground: #0f172a;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      border-width: 0;
+      border-style: solid;
+      border-color: var(--border);
+    }
+    html, body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    h1, h2, h3, h4, p, ul { margin: 0; }
+    button, input, select {
+      font-family: inherit;
+      font-size: 100%;
+      color: inherit;
+      background-color: transparent;
+      margin: 0;
+      padding: 0;
+    }
+    button { cursor: pointer; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    img, canvas { display: block; }
+
+    /* Compiled Utility Rules (205 verified classes) */
+    .absolute { position:absolute; }
+    .accent-\[var\(--primary\)\] { accent-color:var(--primary); }
+    .antialiased { -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale; }
+    .backdrop-blur-sm { backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px); }
+    .bg-\[var\(--background\)\] { background-color:var(--background); }
+    .bg-\[var\(--card\)\] { background-color:var(--card); }
+    .bg-\[var\(--primary\)\] { background-color:var(--primary); }
+    .bg-\[var\(--secondary\)\] { background-color:var(--secondary); }
+    .bg-black\/40 { background-color:rgba(0,0,0,0.40); }
+    .bg-black\/45 { background-color:rgba(0,0,0,0.45); }
+    .bg-black\/55 { background-color:rgba(0,0,0,0.55); }
+    .bg-black\/60 { background-color:rgba(0,0,0,0.60); }
+    .bg-white { background-color:#ffffff; }
+    .bg-white\/20 { background-color:rgba(255,255,255,0.20); }
+    .bg-white\/95 { background-color:rgba(255,255,255,0.95); }
+    .block { display:block; }
+    .border { border-width:1px;border-style:solid; }
+    .border-2 { border-width:2px;border-style:solid; }
+    .border-\[var\(--border\)\] { border-color:var(--border); }
+    .border-\[var\(--primary\)\] { border-color:var(--primary); }
+    .border-b { border-bottom-width:1px;border-bottom-style:solid; }
+    .border-black\/15 { border-color:rgba(0,0,0,0.15); }
+    .border-black\/20 { border-color:rgba(0,0,0,0.20); }
+    .border-t { border-top-width:1px;border-top-style:solid; }
+    .cursor-crosshair { cursor:crosshair; }
+    .cursor-pointer { cursor:pointer; }
+    .drop-shadow-md { filter:drop-shadow(0 4px 6px rgba(0,0,0,0.28)); }
+    .drop-shadow-sm { filter:drop-shadow(0 1px 2px rgba(0,0,0,0.18)); }
+    .first\:rounded-l-lg:first-child { border-top-left-radius:0.5rem;border-bottom-left-radius:0.5rem; }
+    .fixed { position:fixed; }
+    .flex { display:flex; }
+    .flex-1 { flex:1 1 0%; }
+    .flex-col { flex-direction:column; }
+    .flex-wrap { flex-wrap:wrap; }
+    .font-bold { font-weight:700; }
+    .font-medium { font-weight:500; }
+    .font-mono { font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; }
+    .font-semibold { font-weight:600; }
+    .gap-1 { gap:0.25rem; }
+    .gap-1\.5 { gap:0.375rem; }
+    .gap-2 { gap:0.5rem; }
+    .gap-2\.5 { gap:0.625rem; }
+    .gap-3 { gap:0.75rem; }
+    .gap-4 { gap:1rem; }
+    .grid { display:grid; }
+    .grid-cols-1 { grid-template-columns:repeat(1,minmax(0,1fr)); }
+    .grid-cols-2 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .h-10 { height:2.5rem; }
+    .h-28 { height:7rem; }
+    .h-36 { height:9rem; }
+    .h-7 { height:1.75rem; }
+    .h-9 { height:2.25rem; }
+    .h-\[250px\] { height:250px; }
+    .h-\[300px\] { height:300px; }
+    .h-\[330px\] { height:330px; }
+    .h-auto { height:auto; }
+    .hidden { display:none !important; }
+    .hover\:bg-black\/80:hover { background-color:rgba(0,0,0,0.80); }
+    .hover\:bg-white\/30:hover { background-color:rgba(255,255,255,0.30); }
+    .hover\:opacity-80:hover { opacity:0.80; }
+    .hover\:opacity-90:hover { opacity:0.90; }
+    .hover\:scale-\[1\.02\]:hover { transform:scale(1.02); }
+    .inline-flex { display:inline-flex; }
+    .inset-0 { inset:0px; }
+    .items-center { align-items:center; }
+    .items-start { align-items:flex-start; }
+    .items-stretch { align-items:stretch; }
+    .justify-between { justify-content:space-between; }
+    .justify-center { justify-content:center; }
+    .last\:rounded-r-lg:last-child { border-top-right-radius:0.5rem;border-bottom-right-radius:0.5rem; }
+    .leading-tight { line-height:1.25; }
+    .list-disc { list-style-type:disc; }
+    .m-0 { margin:0px; }
+    .max-h-20 { max-height:5rem; }
+    .max-h-24 { max-height:6rem; }
+    .max-h-\[200px\] { max-height:200px; }
+    .max-h-\[245px\] { max-height:245px; }
+    .max-h-\[265px\] { max-height:265px; }
+    .max-h-\[52vh\] { max-height:52vh; }
+    .max-w-7xl { max-width:80rem; }
+    .max-w-\[200px\] { max-width:200px; }
+    .max-w-\[235px\] { max-width:235px; }
+    .max-w-\[255px\] { max-width:255px; }
+    .max-w-\[320px\] { max-width:320px; }
+    .max-w-\[340px\] { max-width:340px; }
+    .max-w-\[380px\] { max-width:380px; }
+    .max-w-\[420px\] { max-width:420px; }
+    .max-w-\[65vw\] { max-width:65vw; }
+    .max-w-\[78\%\] { max-width:78%; }
+    .max-w-full { max-width:100%; }
+    .min-h-\[340px\] { min-height:340px; }
+    .min-w-0 { min-width:0px; }
+    .mt-0\.5 { margin-top:0.125rem; }
+    .mt-1 { margin-top:0.25rem; }
+    .mt-2 { margin-top:0.5rem; }
+    .mx-auto { margin-left:auto;margin-right:auto; }
+    .object-contain { object-fit:contain; }
+    .opacity-80 { opacity:0.80; }
+    .opacity-85 { opacity:0.85; }
+    .overflow-hidden { overflow:hidden; }
+    .overflow-x-auto { overflow-x:auto; }
+    .p-0 { padding:0px; }
+    .p-2 { padding:0.5rem; }
+    .p-2\.5 { padding:0.625rem; }
+    .p-3 { padding:0.75rem; }
+    .p-3\.5 { padding:0.875rem; }
+    .p-4 { padding:1rem; }
+    .p-5 { padding:1.25rem; }
+    .pl-4 { padding-left:1rem; }
+    .pointer-events-none { pointer-events:none; }
+    .pt-1 { padding-top:0.25rem; }
+    .pt-2 { padding-top:0.5rem; }
+    .px-1\.5 { padding-left:0.375rem;padding-right:0.375rem; }
+    .px-2 { padding-left:0.5rem;padding-right:0.5rem; }
+    .px-2\.5 { padding-left:0.625rem;padding-right:0.625rem; }
+    .px-3 { padding-left:0.75rem;padding-right:0.75rem; }
+    .px-3\.5 { padding-left:0.875rem;padding-right:0.875rem; }
+    .px-4 { padding-left:1rem;padding-right:1rem; }
+    .py-0\.5 { padding-top:0.125rem;padding-bottom:0.125rem; }
+    .py-1 { padding-top:0.25rem;padding-bottom:0.25rem; }
+    .py-1\.5 { padding-top:0.375rem;padding-bottom:0.375rem; }
+    .py-2 { padding-top:0.5rem;padding-bottom:0.5rem; }
+    .py-2\.5 { padding-top:0.625rem;padding-bottom:0.625rem; }
+    .py-4 { padding-top:1rem;padding-bottom:1rem; }
+    .relative { position:relative; }
+    .right-1\.5 { right:0.375rem; }
+    .rounded { border-radius:0.25rem; }
+    .rounded-lg { border-radius:0.5rem; }
+    .rounded-xl { border-radius:0.75rem; }
+    .select-none { user-select:none;-webkit-user-select:none; }
+    .shadow-inner { box-shadow:inset 0 2px 4px 0 rgba(0,0,0,0.12); }
+    .shadow-sm { box-shadow:0 1px 2px 0 rgba(0,0,0,0.08); }
+    .shrink-0 { flex-shrink:0; }
+    .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+    .space-y-1\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.375rem; }
+    .space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+    .space-y-2\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.625rem; }
+    .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem; }
+    .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+    .text-\[var\(--foreground\)\] { color:var(--foreground); }
+    .text-\[var\(--muted-foreground\)\] { color:var(--muted-foreground); }
+    .text-\[var\(--primary-foreground\)\] { color:var(--primary-foreground); }
+    .text-\[var\(--secondary-foreground\)\] { color:var(--secondary-foreground); }
+    .text-base { font-size:1rem;line-height:1.5rem; }
+    .text-center { text-align:center; }
+    .text-left { text-align:left; }
+    .text-lg { font-size:1.125rem;line-height:1.75rem; }
+    .text-slate-500 { color:#64748b; }
+    .text-slate-900 { color:#0f172a; }
+    .text-sm { font-size:0.875rem;line-height:1.25rem; }
+    .text-white { color:#ffffff; }
+    .text-white\/80 { color:rgba(255,255,255,0.80); }
+    .text-xl { font-size:1.25rem;line-height:1.75rem; }
+    .text-xs { font-size:0.75rem;line-height:1rem; }
+    .top-1\.5 { top:0.375rem; }
+    .tracking-wider { letter-spacing:0.05em; }
+    .transition-colors { transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease; }
+    .transition-transform { transition:transform 150ms ease; }
+    .truncate { overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+    .underline { text-decoration:underline; }
+    .uppercase { text-transform:uppercase; }
+    .w-32 { width:8rem; }
+    .w-full { width:100%; }
+    .whitespace-nowrap { white-space:nowrap; }
+    .z-10 { z-index:10; }
+    .z-50 { z-index:50; }
+    @media (min-width: 640px) {
+      .sm\:grid-cols-2 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .sm\:grid-cols-3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+      .sm\:grid-cols-4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
+      .sm\:h-32 { height:8rem; }
+      .sm\:h-\[330px\] { height:330px; }
+      .sm\:h-\[360px\] { height:360px; }
+      .sm\:min-h-\[420px\] { min-height:420px; }
+      .sm\:p-4 { padding:1rem; }
+      .sm\:p-5 { padding:1.25rem; }
+      .sm\:p-6 { padding:1.5rem; }
+      .sm\:px-6 { padding-left:1.5rem;padding-right:1.5rem; }
+      .sm\:text-2xl { font-size:1.5rem;line-height:2rem; }
+      .sm\:text-base { font-size:1rem;line-height:1.5rem; }
+      .sm\:text-xl { font-size:1.25rem;line-height:1.75rem; }
+    }
+    @media (min-width: 768px) {
+      .md\:col-span-5 { grid-column:span 5 / span 5; }
+      .md\:col-span-7 { grid-column:span 7 / span 7; }
+      .md\:grid-cols-12 { grid-template-columns:repeat(12,minmax(0,1fr)); }
+      .md\:grid-cols-2 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .md\:grid-cols-4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
+      .md\:grid-cols-5 { grid-template-columns:repeat(5,minmax(0,1fr)); }
+    }
+    @media (min-width: 1024px) {
+      .lg\:col-span-4 { grid-column:span 4 / span 4; }
+      .lg\:col-span-5 { grid-column:span 5 / span 5; }
+      .lg\:col-span-7 { grid-column:span 7 / span 7; }
+      .lg\:col-span-8 { grid-column:span 8 / span 8; }
+      .lg\:grid-cols-12 { grid-template-columns:repeat(12,minmax(0,1fr)); }
+      .lg\:grid-cols-4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
+      .lg\:grid-cols-5 { grid-template-columns:repeat(5,minmax(0,1fr)); }
+      .lg\:grid-cols-8 { grid-template-columns:repeat(8,minmax(0,1fr)); }
+    }
+
+    .checkerboard {
+      background-color: #808080;
+      background-image:
+        linear-gradient(45deg, #707070 25%, transparent 25%),
+        linear-gradient(-45deg, #707070 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #707070 75%),
+        linear-gradient(-45deg, transparent 75%, #707070 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+    }
+    .munsell-gray {
+      background-color: #808080;
+    }
+    .metallic-gold-14k {
+      background: linear-gradient(135deg, #f6e27a 0%, #d4af37 35%, #fff3b0 55%, #b8860b 85%, #f5d76e 100%);
+    }
+    .metallic-gold-18k {
+      background: linear-gradient(135deg, #d4a017 0%, #996515 35%, #e6be5a 55%, #7b5009 85%, #c59b27 100%);
+    }
+    .metallic-silver {
+      background: linear-gradient(135deg, #f5f7fa 0%, #b8c2cc 35%, #ffffff 55%, #8795a1 85%, #dce3ea 100%);
+    }
+    .metallic-pewter {
+      background: linear-gradient(135deg, #b0b7bf 0%, #6e7681 35%, #d0d7de 55%, #4b535d 85%, #959da5 100%);
+    }
+    canvas {
+      touch-action: none;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-7xl mx-auto px-3 sm:px-6 py-4 space-y-4">
+    <!-- Top Header & Navigation -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 flex flex-col gap-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">16-Palette Munsell Flow Engine</span>
+            <span id="activeSeasonBadge" class="text-xs font-medium px-2 py-0.5 rounded border border-[var(--border)] text-[var(--muted-foreground)]">No Season Locked Yet</span>
+          </div>
+          <h1 class="text-lg sm:text-xl font-bold mt-1">Personal Drape Studio &amp; Palette Passport</h1>
+          <p class="text-xs text-[var(--muted-foreground)]">100% local browser processing — white-balance calibration, face cutout draping, 4-round elimination tournament &amp; 640-swatch passport.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btnToggleTheme" onclick="document.documentElement.classList.toggle('light-theme')" type="button" class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] hover:opacity-90 font-medium">☀️/🌙 Theme</button>
+          <button id="btnLoadDemo" type="button" class="text-xs px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90 font-medium">Load Demo Face</button>
+          <label class="text-xs px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 font-semibold cursor-pointer">
+            Upload Photo
+            <input id="fileUploadTop" type="file" accept="image/*" class="hidden" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Multi-Person Profile Switcher Bar (IndexedDB-backed, zero overwrite) -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[var(--border)] text-xs">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Profile:</span>
+          <select id="selActiveProfile" class="text-xs font-semibold px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]"></select>
+          <button id="btnShowNewProfile" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium">+ New</button>
+          <button id="btnShowRenameProfile" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)]">Rename</button>
+          <button id="btnDeleteProfile" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)] text-[var(--muted-foreground)]">Delete</button>
+          <!-- Inline input drawer (avoids browser-blocked prompt() dialogs) -->
+          <span id="profileInlineEditor" class="hidden items-center gap-1">
+            <input id="inpProfileName" type="text" maxlength="32" placeholder="Profile name..." class="text-xs px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] w-32" />
+            <button id="btnSaveProfileName" type="button" class="px-2.5 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">Save</button>
+            <button id="btnCancelProfileName" type="button" class="px-2 py-1 rounded border border-[var(--border)]">✕</button>
+          </span>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button id="btnExportProfilesJson" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)]" title="Export all profiles & cutouts to a portable .json backup">Export Profiles (.json)</button>
+          <label class="px-2.5 py-1 rounded-lg border border-[var(--border)] cursor-pointer" title="Restore or merge profiles from a .json backup">
+            Import (.json)
+            <input id="fileImportProfilesJson" type="file" accept="application/json,.json" class="hidden" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Main Tabs -->
+      <nav class="flex overflow-x-auto whitespace-nowrap gap-1.5 pt-2 border-t border-[var(--border)]" id="mainNav">
+        <button data-tab="studio" class="tab-btn text-xs font-semibold px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">1. Photo &amp; Cutout Studio</button>
+        <button data-tab="tournament" class="tab-btn text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)] text-[var(--foreground)]">2. 4-Round Draping Tournament</button>
+        <button data-tab="passport" class="tab-btn text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)] text-[var(--foreground)]">3. 16-Season Palette Passport</button>
+        <button data-tab="report" class="tab-btn text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)] text-[var(--foreground)]">4. Personal Blueprint &amp; Salon Guide</button>
+      </nav>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- TAB 1: PHOTO & CUTOUT STUDIO               -->
+    <!-- ========================================== -->
+    <section id="tab-studio" class="tab-panel space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Left Canvas Viewport -->
+        <div class="lg:col-span-7 bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 flex flex-col gap-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-sm font-bold">CLEAR Criteria Normalization &amp; Face Cutout</h2>
+              <p class="text-xs text-[var(--muted-foreground)]" id="studioHint">Upload a bare-faced indirect window photo (or click "Load Demo Face") to calibrate white balance and mask out dyed hair/background.</p>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button id="btnUndoMask" type="button" class="text-xs px-2.5 py-1 rounded border border-[var(--border)] hover:opacity-80">Undo Brush/Wand</button>
+              <button id="btnExportPng" type="button" class="text-xs px-2.5 py-1 rounded border border-[var(--border)] hover:opacity-80">Export PNG</button>
+            </div>
+          </div>
+
+          <div class="relative w-full rounded-xl overflow-hidden checkerboard border border-[var(--border)] flex items-center justify-center min-h-[340px] sm:min-h-[420px]">
+            <canvas id="studioCanvas" width="520" height="520" class="max-w-full h-auto cursor-crosshair"></canvas>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+            <span id="wbReadout">White Balance: RGB Gains (1.00, 1.00, 1.00) · Temp 0</span>
+            <button id="btnProceedTournament" type="button" class="text-xs px-3.5 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">Save Cutout &amp; Start Draping →</button>
+          </div>
+        </div>
+
+        <!-- Right Controls -->
+        <div class="lg:col-span-5 space-y-3">
+          <!-- Step 1: White Balance -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xs font-bold uppercase tracking-wider">Step A · White Balance (Color Balancing)</h3>
+              <button id="btnResetWB" type="button" class="text-xs underline text-[var(--muted-foreground)]">Reset WB</button>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">Smartphones auto-shift warm skin blue and cool skin yellow. Click a neutral white reference (printer paper, white towel, or eye sclera) to neutralize camera cast.</p>
+            <button id="btnEyedropperWB" type="button" class="w-full text-xs font-semibold py-2 px-3 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+              🎯 Click to Pick White Reference on Photo
+            </button>
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              <label class="text-xs space-y-1 block">
+                <span class="flex justify-between"><span>Temp Fine-Tune</span><span id="lblTemp" class="font-mono">0</span></span>
+                <input id="rngTemp" type="range" min="-40" max="40" value="0" class="w-full accent-[var(--primary)]" />
+              </label>
+              <label class="text-xs space-y-1 block">
+                <span class="flex justify-between"><span>Exposure</span><span id="lblExp" class="font-mono">0</span></span>
+                <input id="rngExp" type="range" min="-35" max="35" value="0" class="w-full accent-[var(--primary)]" />
+              </label>
+            </div>
+          </div>
+
+          <!-- Step 2: Face Isolation Mode -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xs font-bold uppercase tracking-wider">Step B · Isolate Bare Face (Hide Dyed Hair &amp; BG)</h3>
+              <label class="text-xs flex items-center gap-1.5 cursor-pointer">
+                <input id="chkOvalMask" type="checkbox" checked class="accent-[var(--primary)]" />
+                <span>Oval Crop</span>
+              </label>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <label class="space-y-1">
+                <span class="flex justify-between"><span>Oval X</span><span id="lblOvalX" class="font-mono">50%</span></span>
+                <input id="rngOvalX" type="range" min="20" max="80" value="50" class="w-full accent-[var(--primary)]" />
+              </label>
+              <label class="space-y-1">
+                <span class="flex justify-between"><span>Oval Y</span><span id="lblOvalY" class="font-mono">48%</span></span>
+                <input id="rngOvalY" type="range" min="20" max="80" value="48" class="w-full accent-[var(--primary)]" />
+              </label>
+              <label class="space-y-1">
+                <span class="flex justify-between"><span>Face Width</span><span id="lblOvalW" class="font-mono">30%</span></span>
+                <input id="rngOvalW" type="range" min="14" max="60" value="30" class="w-full accent-[var(--primary)]" />
+              </label>
+              <label class="space-y-1">
+                <span class="flex justify-between"><span>Face Height</span><span id="lblOvalH" class="font-mono">40%</span></span>
+                <input id="rngOvalH" type="range" min="16" max="70" value="40" class="w-full accent-[var(--primary)]" />
+              </label>
+            </div>
+
+            <div class="pt-2 border-t border-[var(--border)] space-y-2">
+              <span class="text-xs font-semibold block">Optional Touch-Up Tools (Click/Drag on Canvas):</span>
+              <div class="flex flex-wrap gap-1.5">
+                <button data-tool="none" class="tool-mode-btn text-xs px-2.5 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium">View Only</button>
+                <button data-tool="wand" class="tool-mode-btn text-xs px-2.5 py-1 rounded border border-[var(--border)]">🪄 Magic Wand BG Erase</button>
+                <button data-tool="erase" class="tool-mode-btn text-xs px-2.5 py-1 rounded border border-[var(--border)]">🧹 Eraser Brush</button>
+                <button data-tool="restore" class="tool-mode-btn text-xs px-2.5 py-1 rounded border border-[var(--border)]">🖌️ Restore Brush</button>
+              </div>
+              <div class="grid grid-cols-2 gap-3 text-xs pt-1">
+                <label class="space-y-1">
+                  <span class="flex justify-between"><span>Wand Tolerance</span><span id="lblTol" class="font-mono">32</span></span>
+                  <input id="rngTol" type="range" min="8" max="85" value="32" class="w-full accent-[var(--primary)]" />
+                </label>
+                <label class="space-y-1">
+                  <span class="flex justify-between"><span>Brush Size</span><span id="lblBrush" class="font-mono">24px</span></span>
+                  <input id="rngBrush" type="range" min="6" max="70" value="24" class="w-full accent-[var(--primary)]" />
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- CLEAR Checklist -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 text-xs space-y-1.5">
+            <div class="font-bold uppercase tracking-wider">CLEAR Photo Self-Audit</div>
+            <ul class="space-y-1 text-[var(--muted-foreground)] list-disc pl-4">
+              <li><strong>C</strong>lean bare skin — zero foundation, blush, lipstick, or beauty filters.</li>
+              <li><strong>L</strong>ight from an indirect window 2–3 ft in front of you (indoor bulbs OFF).</li>
+              <li><strong>E</strong>ven exposure — no harsh sun streaks or shadow splitting your face.</li>
+              <li><strong>A</strong>ll dyed/highlighted hair wrapped or cropped out so skin leads alone.</li>
+              <li><strong>R</strong>eference white sheet calibrated above to remove camera auto-tint.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 2: 4-ROUND DRAPING TOURNAMENT          -->
+    <!-- ========================================== -->
+    <section id="tab-tournament" class="tab-panel hidden space-y-4">
+      <!-- Round Stepper -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap gap-1.5" id="roundNav">
+          <button data-round="0" class="round-btn text-xs font-semibold px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">Round 0 · Stop Signs</button>
+          <button data-round="1" class="round-btn text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)]">Round 1 · LIFT Undertone</button>
+          <button data-round="2" class="round-btn text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)]">Round 2 · Home Season</button>
+          <button data-round="3" class="round-btn text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)]">Round 3 · Flow Bridge</button>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <button id="btnToggleWhip" type="button" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] font-semibold">Mode: Side-by-Side (Switch to Rapid Whip Flip)</button>
+        </div>
+      </div>
+
+      <!-- ROUND 0: STRUCTURAL STOP SIGNS -->
+      <div id="round-panel-0" class="round-panel bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
+        <div>
+          <h2 class="text-base font-bold">Round 0 · Biological "Stop Sign" Elimination Gates</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">"To wear a palette, you must look like the palette." Select your natural post-puberty (age 18–25) hair profile before dyeing or graying.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5" id="hairGateCards">
+          <button data-gate="none" class="gate-card text-left p-3 rounded-xl border-2 border-[var(--primary)] bg-[var(--secondary)] space-y-1">
+            <div class="text-xs font-bold">Skin-Only / Unsure</div>
+            <p class="text-xs text-[var(--muted-foreground)]">Keep all 16 palettes open and let skin reaction decide 100%.</p>
+          </button>
+          <button data-gate="blonde" class="gate-card text-left p-3 rounded-xl border border-[var(--border)] space-y-1">
+            <div class="text-xs font-bold">Natural Blonde (Post-Puberty)</div>
+            <p class="text-xs text-[var(--muted-foreground)]">Light-to-dark natural blonde. Eliminates all 4 Winters &amp; all 4 Autumns (lack structural depth).</p>
+          </button>
+          <button data-gate="medium" class="gate-card text-left p-3 rounded-xl border border-[var(--border)] space-y-1">
+            <div class="text-xs font-bold">Medium Brown / Hazel-Ash-Gold</div>
+            <p class="text-xs text-[var(--muted-foreground)]">Light-to-medium brown hair. Eliminates extreme Light Spring &amp; Light Summer if brows/hair are deep.</p>
+          </button>
+          <button data-gate="deep" class="gate-card text-left p-3 rounded-xl border border-[var(--border)] space-y-1">
+            <div class="text-xs font-bold">Deep Brunette / Black Hair + Brows</div>
+            <p class="text-xs text-[var(--muted-foreground)]">High pigment depth. Eliminates Light Spring &amp; Light Summer immediately.</p>
+          </button>
+          <button data-gate="redhead" class="gate-card text-left p-3 rounded-xl border border-[var(--border)] space-y-1">
+            <div class="text-xs font-bold">Natural Redhead / Auburn</div>
+            <p class="text-xs text-[var(--muted-foreground)]">Dominant pheomelanin. Always Warm — eliminates pure Cool Summer &amp; Winter palettes.</p>
+          </button>
+        </div>
+
+        <div class="p-3 rounded-lg border border-[var(--border)] flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span id="gateSummaryText" class="font-medium">Currently Active: All 16 palettes eligible (0 eliminated).</span>
+          <button id="btnGoRound1" type="button" class="px-3.5 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">Proceed to Round 1 (Undertone) →</button>
+        </div>
+      </div>
+
+      <!-- ROUNDS 1, 2, 3 SHARED DRAPING ARENA -->
+      <div id="drapingArena" class="hidden space-y-4">
+        <!-- Arena Header & Matchup Selector -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 id="arenaTitle" class="text-base font-bold">Round 1 · The LIFT Method™ Binary Undertone Test</h2>
+              <p id="arenaSubtitle" class="text-xs text-[var(--muted-foreground)]">Stare exclusively at the center of your face (under-eyes, jawline, mouth corners). Never pick which color you like as a shirt.</p>
+            </div>
+            <div id="arenaScorePill" class="text-xs font-mono px-2.5 py-1 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">Warm 0 — 0 Cool</div>
+          </div>
+          <div id="matchupPills" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <!-- Optical Neutral N5 Gray Stage (#808080 strictly for unbiased vision) -->
+        <div id="sideBySideStage" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Left Drape Card (Option A) -->
+          <div class="rounded-xl overflow-hidden border-2 border-[var(--border)] flex flex-col" id="cardOptionA">
+            <div class="bg-[var(--card)] px-3 py-2 flex items-center justify-between border-b border-[var(--border)]">
+              <span id="labelOptionA" class="text-xs font-bold">Option A</span>
+              <button id="btnVoteA" type="button" class="text-xs font-semibold px-3 py-1 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">🔔 Ring Bell for A</button>
+            </div>
+            <div class="munsell-gray p-4 flex items-center justify-center">
+              <div id="drapeBackdropA" class="relative w-full max-w-[340px] h-[300px] sm:h-[330px] rounded-xl shadow-inner overflow-hidden flex items-center justify-center border border-black/15">
+                <img class="cutout-img relative z-10 max-h-[245px] max-w-[235px] object-contain pointer-events-none select-none drop-shadow-sm" alt="Face cutout A" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Drape Card (Option B) -->
+          <div class="rounded-xl overflow-hidden border-2 border-[var(--border)] flex flex-col" id="cardOptionB">
+            <div class="bg-[var(--card)] px-3 py-2 flex items-center justify-between border-b border-[var(--border)]">
+              <span id="labelOptionB" class="text-xs font-bold">Option B</span>
+              <button id="btnVoteB" type="button" class="text-xs font-semibold px-3 py-1 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">🔔 Ring Bell for B</button>
+            </div>
+            <div class="munsell-gray p-4 flex items-center justify-center">
+              <div id="drapeBackdropB" class="relative w-full max-w-[340px] h-[300px] sm:h-[330px] rounded-xl shadow-inner overflow-hidden flex items-center justify-center border border-black/15">
+                <img class="cutout-img relative z-10 max-h-[245px] max-w-[235px] object-contain pointer-events-none select-none drop-shadow-sm" alt="Face cutout B" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rapid Whip-Drape Single Stage (Hidden unless Whip Mode toggled) -->
+        <div id="whipStage" class="hidden rounded-xl overflow-hidden border-2 border-[var(--border)]">
+          <div class="bg-[var(--card)] px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)]">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold" id="whipCurrentLabel">Showing Option A</span>
+              <span class="text-xs text-[var(--muted-foreground)]">(Click stage or press Spacebar to whip drape away!)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="btnWhipFlip" type="button" class="text-xs font-semibold px-3 py-1 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)]">⚡ Whip Drape (A ↔ B)</button>
+              <button id="btnWhipVoteCurrent" type="button" class="text-xs font-semibold px-3 py-1 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">🔔 Ring Bell for This Drape</button>
+            </div>
+          </div>
+          <div id="whipClickZone" class="munsell-gray p-5 flex items-center justify-center cursor-pointer">
+            <div id="drapeBackdropWhip" class="relative w-full max-w-[420px] h-[330px] sm:h-[360px] rounded-xl shadow-inner overflow-hidden flex items-center justify-center border border-black/15">
+              <img class="cutout-img relative z-10 max-h-[265px] max-w-[255px] object-contain pointer-events-none select-none drop-shadow-sm" alt="Face cutout Whip" />
+            </div>
+          </div>
+        </div>
+
+        <!-- CCRS 6-Signal Observation Helper + Round Advancement Bar -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <div class="lg:col-span-8 bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xs font-bold uppercase tracking-wider">CCRS 6-Signal Facial Reaction Checklist (Optional Micro-Tally)</h3>
+              <button id="btnClearCCRS" type="button" class="text-xs underline text-[var(--muted-foreground)]">Reset Checks</button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs" id="ccrsGrid"></div>
+          </div>
+
+          <div class="lg:col-span-4 bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 flex flex-col justify-between gap-3">
+            <div class="space-y-1">
+              <div class="text-xs font-bold uppercase tracking-wider">Current Verdict</div>
+              <div id="roundVerdictBox" class="text-xs text-[var(--muted-foreground)]">Vote on the matchups above to lock in this round's winner.</div>
+            </div>
+            <button id="btnNextRoundAction" type="button" class="w-full text-xs font-semibold py-2 px-3 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">Advance to Next Round →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 3: 16-SEASON PALETTE PASSPORT          -->
+    <!-- ========================================== -->
+    <section id="tab-passport" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="selPassportSeason" class="text-xs font-bold uppercase tracking-wider">Inspect Palette:</label>
+            <select id="selPassportSeason" class="text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]"></select>
+            <button id="btnLockThisSeason" type="button" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">🔔 Set as My Iconic Season</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <label class="flex items-center gap-1.5 cursor-pointer">
+              <input id="chkShowFaceOnSwatches" type="checkbox" checked class="accent-[var(--primary)]" />
+              <span>Overlay My Face on Swatches</span>
+            </label>
+            <label class="flex items-center gap-1.5 cursor-pointer">
+              <input id="chkOnlyFavorites" type="checkbox" class="accent-[var(--primary)]" />
+              <span>♥ Favorites Only</span>
+            </label>
+          </div>
+        </div>
+
+        <div id="passportSeasonSummary" class="grid grid-cols-1 md:grid-cols-4 gap-2.5 text-xs pt-2 border-t border-[var(--border)]"></div>
+
+        <!-- Category Filter Strip -->
+        <div id="categoryFilterBar" class="flex overflow-x-auto whitespace-nowrap gap-1.5 pt-1"></div>
+      </div>
+
+      <!-- Live Multi-Swatch Preview + Swatch Grid -->
+      <div class="munsell-gray rounded-xl p-3 sm:p-4 border border-[var(--border)] space-y-3">
+        <div class="flex items-center justify-between text-xs text-white font-medium">
+          <span>Optical Munsell N5 Neutral Gray Backdrop · Tap any swatch for Fullscreen Fitting-Room View</span>
+          <span id="swatchCountLabel">40 shades</span>
+        </div>
+        <div id="swatchGrid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-8 gap-2.5"></div>
+      </div>
+
+      <!-- 20 Signature 5-Color Outfit Stories -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div>
+          <h3 class="text-sm font-bold">Iconic 5-Color Outfit Combinations &amp; Grounding Formulas</h3>
+          <p class="text-xs text-[var(--muted-foreground)]">Curated 5-swatch editorial stories generated strictly from this season's neutrals, anchors, and accent hues.</p>
+        </div>
+        <div id="colorStoriesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 4: PERSONAL BLUEPRINT & SALON GUIDE    -->
+    <!-- ========================================== -->
+    <section id="tab-report" class="tab-panel hidden space-y-4">
+      <div id="reportContainer" class="space-y-4"></div>
+    </section>
+  </div>
+
+  <!-- FULLSCREEN FITTING-ROOM MODAL -->
+  <div id="fittingRoomModal" class="fixed inset-0 z-50 hidden flex-col justify-between p-4 sm:p-6 transition-colors">
+    <div class="flex items-center justify-between gap-2 bg-black/45 text-white backdrop-blur-sm px-4 py-2.5 rounded-xl">
+      <div>
+        <div id="modalSwatchName" class="text-sm sm:text-base font-bold">Color Name</div>
+        <div id="modalSwatchMeta" class="text-xs opacity-85 font-mono">#000000 · Category</div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="btnModalToggleFace" type="button" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-white/20 hover:bg-white/30">Toggle Face</button>
+        <button id="btnModalFav" type="button" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-white/20 hover:bg-white/30">♥ Favorite</button>
+        <button id="btnModalClose" type="button" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-black/60 hover:bg-black/80">✕ Close</button>
+      </div>
+    </div>
+
+    <div class="flex-1 flex items-center justify-center pointer-events-none">
+      <img id="modalCutoutImg" class="max-h-[52vh] max-w-[65vw] object-contain drop-shadow-md" alt="Fitting room face preview" />
+    </div>
+
+    <div class="bg-black/45 text-white backdrop-blur-sm px-4 py-2 rounded-xl flex flex-wrap items-center justify-between gap-2 text-xs">
+      <span id="modalSearchTerms">Online shopping keywords: —</span>
+      <span>Hold screen next to garment in natural/fitting-room light to verify undertone &amp; depth harmony.</span>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. COMPLETE 16-SEASON MUNSELL FLOW DATASET (40 SWATCHES PER SEASON = 640)
+    // =========================================================================
+    const CATEGORIES = [
+      "All",
+      "Whites & Lights",
+      "Dark Neutrals (Better Than Black)",
+      "Mid Neutrals",
+      "Reds & Pinks",
+      "Oranges & Yellows",
+      "Greens",
+      "Blues & Navies",
+      "Purples & Berries"
+    ];
+
+    function mkSwatches(map) {
+      const list = [];
+      for (const [cat, items] of Object.entries(map)) {
+        for (const [name, hex, kw] of items) {
+          list.push({ name, hex, category: cat, keywords: kw || name.toLowerCase() });
+        }
+      }
+      return list;
+    }
+
+    const SEASONS = {
+      true_spring: {
+        id: "true_spring",
+        name: "True Spring",
+        family: "Spring",
+        isHome: true,
+        undertone: "100% Warm (Pheomelanin / Carotene)",
+        value: "Light to Medium",
+        chroma: "Bright, Clear & Reflective",
+        skinType: "Reflective, translucent skin ('Spring Garden') — light bounces off",
+        flows: ["warm_spring", "light_spring", "bright_spring"],
+        cheater: "warm_spring",
+        noGo: "cool_summer",
+        metals: "14k Bright Yellow Gold, Polished Champagne Gold (Avoid oxidized pewter/gunmetal)",
+        betterThanBlack: "Warm Milk Chocolate (#5C3A21) or Bright Marine Navy (#1D3F6E)",
+        groundingRule: "Restraint Rule: 2 Warm Neutrals + 1 Pop of Color (e.g., camel trouser + warm ivory blouse + poppy red lip/shoe).",
+        hairGuide: {
+          rule: "Stay within ±2 levels of natural 20s color. Keep pigment golden, honey, strawberry, or warm rich light-brown.",
+          askFor: "Golden honey gloss, warm caramel babylights, strawberry-gold dimension, warm champagne.",
+          avoid: "Icy ash toner, purple/blue shampoo over-toning, jet black, cool mushroom brown.",
+          grayTransition: "Warm creamy champagne-ivory gray."
+        },
+        makeupGuide: {
+          blush: "Fresh Peach, Warm Apricot, Clear CoralPink (1–2 shades deeper than pinched cheek).",
+          lipstick: "Poppy Red, Warm Coral, Peach Melba, Sheer Watermelon.",
+          prints: "Crisp medium-scale florals, cheerful stripes, polka dots on warm ivory grounds; lively contrast."
+        },
+        anchors: { white: "Warm Butter Ivory", darkNeutral: "Warm Camel / Milk Chocolate", eyeEnhancer: "Light Turquoise", pop: "Coral Poppy" },
+        executive: ["Bright Marine Navy (#1D3F6E)", "Warm Butter Ivory (#FBF3DC)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Warm Butter Ivory","#FBF3DC","ivory cream"],["Champagne Cream","#F6E7C1","champagne"],["Vanilla Buff","#F2DDA6","vanilla"],["Warm Peach Tint","#FCE1C8","light peach"],[" Almond Milk","#EFE0C6","almond"]],
+          "Dark Neutrals (Better Than Black)": [["Milk Chocolate","#5C3A21","milk chocolate brown"],["Saddle Tan","#7A4B28","saddle brown"],["Golden Bronze","#6E522C","bronze brown"],["Bright Marine Navy","#1D3F6E","bright navy"],["Warm Espresso Tan","#4D321D","warm dark brown"]],
+          "Mid Neutrals": [["Classic Camel","#C69C6D","camel"],["Honey Tan","#D4AF7A","honey tan"],["Warm Sand","#E2C799","warm sand"],["Golden Khaki","#B89B5E","golden khaki"],["Warm Dove Gold","#C4B293","warm beige"]],
+          "Reds & Pinks": [["Poppy Red","#E63B2E","poppy red"],["Clear Coral","#FF6F61","coral"],["Peach Blossom","#FF9A8B","peach pink"],["Warm Flamingo","#F76D82","warm pink"],[" Geranium Red","#E0473C","geranium"]],
+          "Oranges & Yellows": [["Tangerine Glow","#F57C20","tangerine"],["Apricot Nectar","#FB9E58","apricot"],["Marigold Sun","#F6B21B","marigold"],["Daffodil Yellow","#FCE043","daffodil yellow"],["Canary Warm","#FFD438","warm yellow"]],
+          "Greens": [["Sprout Green","#78BE20","sprout lime green"],["Fresh Kelly Green","#2E9E47","kelly green"],["Apple Meadow","#5BB84D","apple green"],["Warm Mint","#7ED9B5","warm mint"],["Spring Leaf","#8AC926","leaf green"]],
+          "Blues & Navies": [["Light Turquoise","#38C6BD","light turquoise"],["Warm Aqua","#4DD4D0","aqua"],["Clear Robin's Egg","#5BC0CE","robins egg blue"],["Warm Cornflower","#4D7EA8","warm blue"],["Periwinkle Spring","#6876C4","warm periwinkle"]],
+          "Purples & Berries": [["Warm Violet","#7F58AF","warm violet"],["Hyacinth Purple","#8C6BB9","hyacinth"],["Warm Coral-Berry","#DF5277","coral berry"],["Tropical Orchid","#B565A7","warm orchid"],["Crocus Lilac","#A984C9","crocus purple"]]
+        })
+      },
+
+      warm_spring: {
+        id: "warm_spring",
+        name: "Warm Spring",
+        family: "Spring",
+        isHome: false,
+        undertone: "100% Warm (Spring → Autumn Flow)",
+        value: "Medium-Light to Medium",
+        chroma: "Warm, Golden & Moderately Bright",
+        skinType: "Golden-reflective skin with slightly richer Autumnal grounding",
+        flows: ["true_spring", "warm_autumn", "light_spring"],
+        cheater: "true_spring",
+        noGo: "cool_summer",
+        metals: "14k–18k Yellow Gold, Brushed Brass, Warm Copper",
+        betterThanBlack: "Cognac Brown (#633B1F) or Warm Naval Teal (#1B435D)",
+        groundingRule: "Pair golden camel/cognac bases with one sun-drenched coral, turquoise, or moss-lime accent.",
+        hairGuide: {
+          rule: "Rich golden blonde, copper-strawberry, golden light-to-medium chestnut within ±2 levels.",
+          askFor: "Golden copper gloss, honey-chestnut dimension, warm butterscotch.",
+          avoid: "Cool platinum, ash brown, blue-black.",
+          grayTransition: "Golden-flaxen silver-cream."
+        },
+        makeupGuide: {
+          blush: "Warm Apricot, Terracotta-Peach, Golden Coral.",
+          lipstick: "Tomato-Coral, Warm Peach-Nude, Cinnamon Coral.",
+          prints: "Botanical prints,paisleys, and golden geometric motifs with low-to-medium warm contrast."
+        },
+        anchors: { white: "Rich Cream", darkNeutral: "Cognac Brown", eyeEnhancer: "Warm Turquoise-Teal", pop: "Tomato Coral" },
+        executive: ["Warm Naval Blue (#1E4263)", "Rich Cream (#F7E8C6)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Rich Cream","#F7E8C6","rich cream"],["Golden Ivory","#F4DFB0","golden ivory"],["Buff Cream","#EBD2A0","buff"],["Soft Apricot Cream","#F9D8B6","apricot cream"],["Warm Parchment","#EDE0C4","parchment"]],
+          "Dark Neutrals (Better Than Black)": [["Cognac Brown","#633B1F","cognac brown"],["Warm Chestnut","#58351C","chestnut"],["Bronze Olive-Brown","#5E4926","bronze brown"],["Warm Naval Blue","#1E4263","warm navy"],["Toasted Pecan","#734829","pecan brown"]],
+          "Mid Neutrals": [["Golden Camel","#C29158","golden camel"],["Biscuit Tan","#CCA472","biscuit tan"],["Warm Buckskin","#B88A52","buckskin"],["Safari Gold-Khaki","#A98E52","warm khaki"],["Honey Taupe","#B59C7B","honey taupe"]],
+          "Reds & Pinks": [["Tomato Coral","#E24A33","tomato coral"],["Warm Salmon","#F47B67","salmon"],["Papaya Pink","#F26B5B","papaya"],["Spiced Coral","#D6523E","spiced coral"],["Peach Rose","#F39481","warm peach pink"]],
+          "Oranges & Yellows": [["Persimmon","#EC6A24","persimmon"],["Mango Gold","#F49D2A","mango"],["Amber Yellow","#E8A91F","amber yellow"],["Sunflower","#F5C22B","sunflower yellow"],["Warm Ochre-Gold","#D99B26","golden yellow"]],
+          "Greens": [["Mossy Lime","#84AD2B","mossy lime"],["Meadow Olive","#639436","warm green"],["Chartreuse Leaf","#9CC131","chartreuse"],["Warm Jade","#2F9C77","warm jade"],[" Pistachio Gold","#9DC468","pistachio"]],
+          "Blues & Navies": [["Warm Turquoise","#29AFA8","warm turquoise"],["Teal Lagoon","#1F8389","lagoon teal"],["Aqua Marine","#45BFB8","aquamarine"],["Warm Teal-Blue","#26647E","teal blue"],["Golden Periwinkle","#5E72B2","periwinkle"]],
+          "Purples & Berries": [["Warm Hyacinth","#7C5CA3","hyacinth"],["Golden Orchid","#A85D98","warm orchid"],["Spiced Berry","#C94A6A","warm berry"],["Warm Mulberry-Violet","#844679","mulberry"],["Sunset Mauve-Gold","#B96E84","warm mauve"]]
+        })
+      },
+
+      light_spring: {
+        id: "light_spring",
+        name: "Light Spring",
+        family: "Spring",
+        isHome: false,
+        undertone: "Neutral-Warm (Spring → Summer Light Flow)",
+        value: "Light (High Value — Non-negotiable Blonde/Light Hair)",
+        chroma: "Delicate, Clear & Airy",
+        skinType: "Delicate, translucent, low-contrast reflective skin",
+        flows: ["true_spring", "light_summer", "warm_spring"],
+        cheater: "light_summer",
+        noGo: "deep_winter",
+        metals: "Champagne Gold, Light 14k Yellow Gold, Warm Rose Gold (Can mix fine silver)",
+        betterThanBlack: "Warm Dove Taupe (#7E6F63) or Light Marine Navy (#35547A)",
+        groundingRule: "Keep head-to-toe value light-to-medium; heavy dark blocks chop your silhouette in half.",
+        hairGuide: {
+          rule: "Must stay light! Golden blonde, champagne blonde, light strawberry blonde (never dark brunette).",
+          askFor: "Champagne-honey balayage, buttercream blonde, soft warm gloss.",
+          avoid: "Dark root smudge below level 7, espresso brown, stark platinum-gray.",
+          grayTransition: "Silky pearl-champagne blonde-white."
+        },
+        makeupGuide: {
+          blush: "Petal Peach, Pink-Coral, Sheer Apricot Blossom.",
+          lipstick: "Sheer Watermelon, Peach-Pink Gloss, Light Coral Rose.",
+          prints: "Delicate watercolor florals, airy gingham, low-contrast light tonal textures."
+        },
+        anchors: { white: "Whipped Cream Ivory", darkNeutral: "Light Marine Blue / Warm Taupe", eyeEnhancer: "Clear Aqua Glass", pop: "Watermelon Pink" },
+        executive: ["Light Marine Navy (#35547A)", "Whipped Cream Ivory (#FCF6E6)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Whipped Cream Ivory","#FCF6E6","soft ivory"],["Seashell Peach","#FDEAE1","seashell"],["Champagne Mist","#F7EBD2","champagne"],["Warm Pearl","#F4EDE2","warm pearl"],["Buttercream","#FBF0C9","buttercream"]],
+          "Dark Neutrals (Better Than Black)": [["Warm Dove Taupe","#7E6F63","warm taupe"],["Light Cocoa","#7A5C49","light cocoa"],["Light Marine Navy","#35547A","light navy"],["Soft Camel-Brown","#8D6E53","camel brown"],["Driftwood Gold","#877865","driftwood"]],
+          "Mid Neutrals": [["Light Camel","#D7B68C","light camel"],["Cashmere Sand","#E5CFAF","sand"],["Oatmeal Honey","#DEC8A8","oatmeal"],["Rose-Beige Warm","#D8B8A6","rose beige"],["Warm Pebble","#C4B7A6","pebble beige"]],
+          "Reds & Pinks": [["Watermelon Pink","#F66D7E","watermelon pink"],["Peach Blossom","#FFA69E","peach pink"],["Sweet Coral","#FF8577","light coral"],["Guava Pink","#F4838F","guava"],["Warm Ballet Rose","#F7B2B7","warm light pink"]],
+          "Oranges & Yellows": [["Soft Apricot","#FBB07C","light apricot"],["Nectarine Tint","#FC9962","nectarine"],["Buttercup Yellow","#FCE679","buttercup"],["Lemon Chiffon","#FDF0A6","lemon chiffon"],["Sorbet Peach","#FCD0A1","peach sorbet"]],
+          "Greens": [["Mint Aqua","#8FE3C8","mint aqua"],["Soft Apple","#8BD46E","soft apple green"],["Pistachio Tint","#AEE08E","pistachio"],["Celadon Spring","#9CD8B0","celadon"],["Key Lime","#A5DC57","key lime"]],
+          "Blues & Navies": [["Aqua Glass","#75DBD9","aqua"],["Clear Sky Blue","#6EC3E8","clear sky blue"],["Powder Turquoise","#68CED6","powder turquoise"],["Light Periwinkle","#8395D6","light periwinkle"],["Warm Forget-Me-Not","#77A9DC","light blue"]],
+          "Purples & Berries": [["Wisteria","#A992D4","wisteria"],["Sweet Pea Pink-Lilac","#D18BBF","pink lilac"],["Light Warm Orchid","#C688C2","light orchid"],["Sorbet Berry","#E36D92","light berry"],["Soft Hyacinth","#9785CA","hyacinth"]]
+        })
+      },
+
+      bright_spring: {
+        id: "bright_spring",
+        name: "Bright Spring",
+        family: "Spring",
+        isHome: false,
+        undertone: "Neutral-Warm (Spring → Winter Bright Flow — 'Unicorn Palette')",
+        value: "Medium-Light to Medium-High Contrast",
+        chroma: "Extreme Clarity & Vivid Saturation",
+        skinType: "Crystalline, high-clarity reflective skin + sparkling jewel eyes",
+        flows: ["true_spring", "bright_winter", "warm_spring"],
+        cheater: "bright_winter",
+        noGo: "soft_summer",
+        metals: "Polished 14k Yellow Gold + Bright White Gold / Diamonds (High-shine finish, never matte)",
+        betterThanBlack: "Midnight Sapphire Navy (#142B54) or Espresso Charcoal (#332A26)",
+        groundingRule: "Pair crisp high-clarity neutrals with one electric focal hue; avoid anything dusty, muddy, or heather-grayed.",
+        hairGuide: {
+          rule: "Keep high gloss and clarity! Clear golden brown, glossy medium-dark chestnut, or crisp bright golden blonde.",
+          askFor: "Clear shine gloss, high-clarity warm-neutral dimension.",
+          avoid: "Matte dusty ash toners, muddy olive-gold.",
+          grayTransition: "Brilliant silver-champagne sparkle."
+        },
+        makeupGuide: {
+          blush: "Vivid Coral, Clear Pop Pink, Bright Poppy Cheek.",
+          lipstick: "Flame Scarlet, Electric Coral, Hot Watermelon, Glossy Ruby-Coral.",
+          prints: "Crisp high-contrast graphic prints, bold tropicals, clean geometric color-blocking."
+        },
+        anchors: { white: "Crisp Warm Ivory", darkNeutral: "Midnight Sapphire Navy", eyeEnhancer: "Vivid Turquoise", pop: "Electric Coral-Red" },
+        executive: ["Midnight Sapphire Navy (#142B54)", "Crisp Warm Ivory (#FDF9EC)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Crisp Warm Ivory","#FDF9EC","crisp ivory"],["Porcelain Cream","#FAF1DC","porcelain"],["Clear Ice Peach","#FFE6D9","ice peach"],["Bright Champagne","#F7E9C4","champagne"],["Clean Alabaster","#F8F6F0","alabaster"]],
+          "Dark Neutrals (Better Than Black)": [["Midnight Sapphire Navy","#142B54","bright dark navy"],["Espresso Charcoal","#332A26","dark espresso"],["Clear Dark Bronze","#473829","dark bronze"],["Ink Marine","#1A3868","marine navy"],["Deep Warm Graphite","#3F4045","graphite"]],
+          "Mid Neutrals": [["Clear Warm Taupe","#9C8D7E","clear taupe"],["Crisp Camel","#C99E67","crisp camel"],["Warm Platinum Sand","#D5C7B4","warm sand"],["Clear Dove Gray","#A4A5A8","clear gray"],["Golden Stone","#BFA888","stone"]],
+          "Reds & Pinks": [["Flame Scarlet","#F02D22","scarlet red"],["Electric Coral","#FF4F4B","electric coral"],["Hot Watermelon","#FF3B77","hot pink coral"],["Vivid Strawberry","#E82C5A","strawberry red"],[" Hibiscus Pink","#F94D8B","hibiscus"]],
+          "Oranges & Yellows": [["Vivid Tangerine","#FF6A00","vivid orange"],["Electric Marigold","#FFB300","bright marigold"],["Clear Canary","#FFE119","canary yellow"],["Sunburst Lemon","#FFF033","bright yellow"],["Coral Orange","#FF5E2B","coral orange"]],
+          "Greens": [["Vivid Emerald","#00A86B","emerald green"],["Electric Lime","#6CD400","lime green"],["Clear Kelly","#14B850","bright kelly green"],["Malachite","#0BB882","malachite"],["Tropical Mint","#2CE0B8","bright mint"]],
+          "Blues & Navies": [["Vivid Turquoise","#00C5CD","vivid turquoise"],["Electric Cobalt","#0057D9","cobalt blue"],["Cyan Lagoon","#00AEEF","cyan blue"],["Sapphire Bright","#1C49A8","sapphire"],["Clear Periwinkle","#4F64D6","bright periwinkle"]],
+          "Purples & Berries": [["Bright Violet","#7436C9","bright violet"],["Electric Orchid","#B833B8","bright orchid"],["Magenta Coral","#E6257E","warm magenta"],["Vivid Iris","#5E4AE3","iris purple"],["Fuchsia Berry","#D61F69","fuchsia"]]
+        })
+      },
+
+      true_summer: {
+        id: "true_summer",
+        name: "True Summer",
+        family: "Summer",
+        isHome: true,
+        undertone: "100% Cool (Eumelanin / Hemoglobin)",
+        value: "Light to Medium",
+        chroma: "Soft, Smoky & Diffused (Cool + Gray)",
+        skinType: "Cool rosy/pink/taupe-reflecting complexion harmonized by sun-bleached smoky tones",
+        flows: ["cool_summer", "light_summer", "soft_summer"],
+        cheater: "cool_summer",
+        noGo: "warm_autumn",
+        metals: "Brushed Silver, Titanium, Pewter, Nickel, Soft White Gold (Avoid yellow/orange gold)",
+        betterThanBlack: "Smoky Slate Navy (#2D3E52) or Pewter Charcoal (#484F56)",
+        groundingRule: "Tonal smoky layering ('July Sunset') — blend low-to-medium contrast blues, roses, plums, and blue-grays.",
+        hairGuide: {
+          rule: "Stay cool and ash-toned within ±2 levels: cool ash blonde, mousy ash brown (never 'mousy' — it's smoky cashmere!), cool medium brunette.",
+          askFor: "Cool ash gloss, smoky mushroom dimension, neutral-cool pearl highlights.",
+          avoid: "Strawberry blonde, golden caramel, copper/red, stark jet black.",
+          grayTransition: "Soft dove-pewter and silver-mist."
+        },
+        makeupGuide: {
+          blush: "Dusty Rose, Cool Mauve, Soft Raspberry Petal.",
+          lipstick: "Rosewood, Cool Mauve-Pink, Soft Berry, Muted Plum.",
+          prints: "Watercolor florals, soft toile, chambray stripes, low-contrast tonal patterns."
+        },
+        anchors: { white: "Soft Rose-White", darkNeutral: "Smoky Slate Navy", eyeEnhancer: "Slate Cornflower Blue", pop: "Raspberry Rose" },
+        executive: ["Smoky Slate Navy (#2D3E52)", "Soft Rose-White (#F4F2F5)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Soft Rose-White","#F4F2F5","soft white"],["Cool Pearl","#EAECEF","pearl white"],["Dove Mist","#DFE3E8","dove gray"],["Shell Pink-White","#F5E9EE","shell pink"],["Icy Lavender-White","#ECEAF4","ice lavender"]],
+          "Dark Neutrals (Better Than Black)": [["Smoky Slate Navy","#2D3E52","slate navy"],["Pewter Charcoal","#484F56","pewter charcoal"],["Cool Cocoa-Taupe","#5C5055","cool dark taupe"],["Blue-Charcoal","#3B4450","blue charcoal"],["Deep Plum-Gray","#4E4052","plum charcoal"]],
+          "Mid Neutrals": [["Rose Taupe","#9B8B91","rose taupe"],["Cool Gull Gray","#9AA2AC","cool gray"],["Blue-Stone","#7F8C9A","slate gray"],["Smoky Driftwood","#8C8588","cool taupe"],["Silvered Mauve-Gray","#A89EA7","mauve gray"]],
+          "Reds & Pinks": [["Dusty Rose","#C77D92","dusty rose"],["Raspberry Rose","#B84A6E","raspberry"],["Powder Pink","#E5B3C3","powder pink"],["Cool Watermelon","#D45D79","cool rose red"],["Mauve Carnation","#C98CA1","mauve pink"]],
+          "Oranges & Yellows": [["Primrose Lemon","#F2ECA7","cool pale yellow"],["Moonlight Yellow","#EDE7B1","soft lemon"],["Cool Rose-Melon","#DF8594","rose melon"],["Blush Sorbet","#E8A5B2","blush"],["Champagne Ice-Cool","#E9E4D8","cool champagne"]],
+          "Greens": [["Seafoam Sage","#8AB8A8","seafoam"],["Blue-Spruce","#487872","blue spruce"],["Cool Eucalyptus","#6E9990","eucalyptus"],["Soft Jade Mist","#76B0A4","cool jade"],["Silvered Pine","#3D6462","cool pine"]],
+          "Blues & Navies": [["Powder Blue","#9BBAD6","powder blue"],["Slate Cornflower","#6484AA","slate blue"],["French Blue-Gray","#5B7B9C","french blue"],["hydrangea Blue","#7D9EC0","hydrangea blue"],["Periwinkle Mist","#7D89B8","soft periwinkle"]],
+          "Purples & Berries": [["Smoky Plum","#6F496D","smoky plum"],["English Lavender","#9E8BB8","lavender"],["Wisteria Mist","#8E7CA8","wisteria"],["Mulberry Rose","#8B4769","mulberry"],["Soft Amethyst","#866A9E","amethyst"]]
+        })
+      },
+
+      cool_summer: {
+        id: "cool_summer",
+        name: "Cool Summer",
+        family: "Summer",
+        isHome: false,
+        undertone: "100% Cool (Summer → Winter Flow — The Color Countess's Own Palette!)",
+        value: "Medium to Medium-Deep",
+        chroma: "Moderate-to-Crisp Cool (Black + Powdering of Gray)",
+        skinType: "Cool rosy/pink reflection needing firmer depth than True Summer without Winter's harshness",
+        flows: ["true_summer", "cool_winter", "soft_summer"],
+        cheater: "cool_winter",
+        noGo: "true_spring",
+        metals: "Platinum, Polished & Brushed Silver, Titanium, White Gold",
+        betterThanBlack: "Cool Gunmetal Charcoal (#343B44) or Deep Royal Navy (#1B2E4B)",
+        groundingRule: "Medium-high cool contrast: pair crisp cool white or gunmetal with vivid plum, raspberry, or sapphire.",
+        hairGuide: {
+          rule: "Dark cool ash brown, cool espresso-ash, cool silver-salted brunette within ±2 levels. ZERO golden/strawberry warmth.",
+          askFor: "Cool dark ash brown gloss, neutral-cool brunette, zero gold/red kicker.",
+          avoid: "Strawberry blonde, golden highlights, warm chestnut, copper.",
+          grayTransition: "Crisp pewter-silver and cool platinum-ash."
+        },
+        makeupGuide: {
+          blush: "Cool Berry-Rose, Rosy Plum, Cool Mauve.",
+          lipstick: "Vivid Plum, Cool Raspberry, Blue-Based Berry Red, Cool Rose.",
+          prints: "Structured florals, crisp pinstripes, houndstooth in navy/charcoal & soft white."
+        },
+        anchors: { white: "Crisp Cool Soft-White", darkNeutral: "Deep Royal Navy / Gunmetal", eyeEnhancer: "Sapphire Teal", pop: "Vivid Plum" },
+        executive: ["Deep Royal Navy (#1B2E4B)", "Crisp Cool Soft-White (#F5F7FA)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Crisp Cool Soft-White","#F5F7FA","cool white"],["Icy Pearl","#E8EDF3","icy pearl"],["Frost Gray","#D7DFE8","frost gray"],["Icy Rose","#F3E3EC","icy pink"],["Cool Lilac Ice","#EAE6F5","ice lilac"]],
+          "Dark Neutrals (Better Than Black)": [["Deep Royal Navy","#1B2E4B","royal navy"],["Gunmetal Charcoal","#343B44","gunmetal"],["Cool Dark Cocoa","#493D43","cool dark brown"],["Midnight Slate","#243040","midnight slate"],["Blackened Plum-Gray","#3C2E42","dark plum"]],
+          "Mid Neutrals": [["Cool Charcoal Gray","#5D6670","charcoal gray"],["Steel Pewter","#7D8792","pewter"],["Cool Taupe-Gray","#857B82","cool taupe"],["Slate Flannel","#6D7A88","flannel gray"],["Silvered Rose-Taupe","#9D8D96","rose taupe"]],
+          "Reds & Pinks": [["Blue-Raspberry Red","#B81D50","raspberry red"],["Cool Cherry","#A61C46","cool cherry"],["Fuchsia Rose","#C83E78","fuchsia rose"],["Cool Carnation","#DF7A9E","cool pink"],["Cranberry","#962249","cranberry"]],
+          "Oranges & Yellows": [["Icy Lemon","#F3F0B2","icy yellow"],["Cool Sorbet Rose","#D96B88","rose sorbet"],["Orchid Melon","#CF6F93","cool melon"],["Silver Champagne","#E2E0DC","silver champagne"],["Frost Primrose","#EDEAA6","pale cool yellow"]],
+          "Greens": [["Cool Emerald-Teal","#16786B","emerald teal"],["Deep Sea Pine","#1D5B58","sea pine"],["Cool Jade","#359486","cool jade"],["Spruce Blue-Green","#2B6C6D","spruce"],["Icy Mint-Aqua","#9AD4CC","icy mint"]],
+          "Blues & Navies": [["Sapphire Blue","#1F4E8C","sapphire blue"],["Cool Royal Blue","#2458A6","royal blue"],["Vivid Periwinkle","#5468B8","periwinkle"],["Cerulean Cool","#2D76A8","cool cerulean"],["Icy Cornflower","#7699C9","cornflower blue"]],
+          "Purples & Berries": [["Vivid Plum","#6D2A6A","vivid plum"],["Royal Amethyst","#6A4394","amethyst"],["Boysenberry","#7E2558","boysenberry"],["Cool Violet","#5E3B8C","cool violet"],["Orchid Berry","#A64B8A","orchid"]]
+        })
+      },
+
+      light_summer: {
+        id: "light_summer",
+        name: "Light Summer",
+        family: "Summer",
+        isHome: false,
+        undertone: "Neutral-Cool (Summer → Spring Light Flow)",
+        value: "Light (High Value — Blonde to Dark-Blonde Features)",
+        chroma: "Soft-Clear, Airy & Delicate",
+        skinType: "Delicate neutral-cool skin with low contrast and gentle clarity",
+        flows: ["true_summer", "light_spring", "soft_summer"],
+        cheater: "light_spring",
+        noGo: "deep_autumn",
+        metals: "Brushed & Shiny Silver, White Gold, Soft Rose Gold",
+        betterThanBlack: "Soft Denim Navy (#3B5372) or Cool Driftwood Gray (#6D7178)",
+        groundingRule: "Airy tonal lightness — keep neutrals in pearl, rose-beige, and soft denim blue rather than heavy darks.",
+        hairGuide: {
+          rule: "Cool champagne blonde, ash blonde, light pearl-ash brown (never heavy dark brunette).",
+          askFor: "Pearl blonde gloss, cool sandy babylights, beige-ash toner.",
+          avoid: "Orange-gold brass, dark espresso, jet black.",
+          grayTransition: "Luminous pearl-silver white."
+        },
+        makeupGuide: {
+          blush: "Ballet Pink, Cool Petal Rose, Soft Peony.",
+          lipstick: "Sheer Rose-Pink, Cool Guava, Soft Raspberry Gloss.",
+          prints: "Airy stripes, small-to-medium ditsy florals, soft chambray textures."
+        },
+        anchors: { white: "Alabaster Soft White", darkNeutral: "Soft Denim Navy", eyeEnhancer: "Ice Aqua-Blue", pop: "Carnation Rose" },
+        executive: ["Soft Denim Navy (#3B5372)", "Alabaster Soft White (#F7F8FA)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Alabaster Soft White","#F7F8FA","alabaster"],["Light Pearl","#ECEFF3","pearl"],["Blush Mist","#F8E9EE","blush white"],["Cool Ivory-Silk","#F3F0EA","silk white"],["Sky Ice","#E8F1F8","ice blue"]],
+          "Dark Neutrals (Better Than Black)": [["Soft Denim Navy","#3B5372","denim navy"],["Cool Driftwood","#6D7178","driftwood gray"],["Taupe Cocoa-Cool","#74666B","cool taupe"],["Slate Blue-Gray","#53667A","slate"],["Smoky Mauve-Brown","#6E5B64","mauve brown"]],
+          "Mid Neutrals": [["Cool Rose-Beige","#CDB7BC","rose beige"],["Silver Dove","#B7BEC7","dove gray"],["Light Greige","#C4C0BC","light greige"],["Pebble Mist","#A6AEB8","pebble gray"],["Soft Mink","#A89B9F","mink"]],
+          "Reds & Pinks": [["Carnation Rose","#E27898","carnation pink"],["Ballet Pink","#F2B8C8","ballet pink"],["Cool Watermelon-Light","#E35D7A","light watermelon"],["Peony Pink","#DF8BA5","peony"],["Strawberry Ice","#EA9AB0","strawberry pink"]],
+          "Oranges & Yellows": [["Pale Primrose","#F5F1B5","primrose yellow"],["Lemon Ice","#F7F5C8","lemon ice"],["Cool Peach-Rose","#F0A3A8","pink peach"],["Coral-Rose Light","#E88392","cool coral pink"],["Pearl Champagne","#EAE5D9","champagne"]],
+          "Greens": [["Soft Sea-Glass","#98D4C6","sea glass"],["Ice Mint","#B2E4D8","ice mint"],["Cool Sage-Aqua","#82BFB3","aqua sage"],["Silvered Pistachio","#A7CFB8","cool mint"],["Lagoon Mist","#74B8B5","light teal"]],
+          "Blues & Navies": [["Baby Sky Blue","#8EC2E6","sky blue"],["Periwinkle Sky","#899DD9","light periwinkle"],["Aqua Ice","#7FD0DC","aqua blue"],["Chambray Blue","#759CC2","chambray"],[" Robin's Egg Cool","#6EC2D1","cool aqua"]],
+          "Purples & Berries": [["Soft Lilac","#B7A2D4","lilac"],["Orchid Mist","#C89BC7","light orchid"],["Sweet Lavender","#A795CC","lavender"],["Cool Berry-Rose","#C25C84","light berry"],["Hydrangea Violet","#9B8CC8","violet mist"]]
+        })
+      },
+
+      soft_summer: {
+        id: "soft_summer",
+        name: "Soft Summer",
+        family: "Summer",
+        isHome: false,
+        undertone: "Neutral-Cool (Summer → Autumn Muted Flow)",
+        value: "Medium (Low-to-Medium Contrast)",
+        chroma: "Muted, Smoky & Velvety",
+        skinType: "Neutral-cool skin with soft, blended eye/hair chroma (often olive or neutral-beige overtone)",
+        flows: ["true_summer", "soft_autumn", "cool_summer"],
+        cheater: "soft_autumn",
+        noGo: "bright_spring",
+        metals: "Brushed Pewter, Matte Silver, Brushed Rose Gold, Oxidized Silver (Avoid mirror-bright yellow gold)",
+        betterThanBlack: "Muted Indigo-Charcoal (#394252) or Charcoal Cocoa (#4F4649)",
+        groundingRule: "Velvety muted monochrome & analogous blends — avoid neon clarity or stark black-and-white contrast.",
+        hairGuide: {
+          rule: "Smoky mushroom brown, ash-beige bronde, soft cool-neutral espresso within ±2 levels.",
+          askFor: "Mushroom brown gloss, muted ash-beige balayage, soft lived-in shadow root.",
+          avoid: "Bright copper, vivid golden blonde, harsh blue-black.",
+          grayTransition: "Smoky taupe-silver and soft pewter."
+        },
+        makeupGuide: {
+          blush: "Muted Mauve, Dusty Fig-Rose, Soft Tawny-Rose.",
+          lipstick: "Mauve-Nude, Dusty Plum, Muted Rosewood, Fig Berry.",
+          prints: "Muted tapestry,herringbone, diffused botanicals, feathered plaids."
+        },
+        anchors: { white: "Oyster Soft White", darkNeutral: "Charcoal Cocoa / Muted Indigo", eyeEnhancer: "Dusty Sage-Jade", pop: "Muted Fig-Berry" },
+        executive: ["Muted Indigo-Navy (#354458)", "Oyster Soft White (#EFECE8)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Oyster Soft White","#EFECE8","oyster white"],["Almond Mist","#E6E1DC","soft off white"],["Silver Putty","#DDDAD6","putty"],["Dusty Blush-White","#EDE2E4","blush mist"],["Sage Mist","#E1E7E3","sage white"]],
+          "Dark Neutrals (Better Than Black)": [["Charcoal Cocoa","#4F4649","charcoal brown"],["Muted Indigo-Navy","#354458","muted navy"],["Deep Pewter","#474D54","dark pewter"],["Smoky Espresso-Taupe","#54494B","dark taupe"],["Aubergine Charcoal","#493A47","dark plum"]],
+          "Mid Neutrals": [["Mushroom Taupe","#938887","mushroom taupe"],["Cool Greige","#A8A29E","greige"],["Fawn Mauve-Taupe","#9E8E90","mauve taupe"],["Slate Putty","#858D94","slate gray"],["Weathered Driftwood","#8A837E","driftwood"]],
+          "Reds & Pinks": [["Mauve Rose","#B67687","mauve rose"],["Antique Rose","#C28996","antique rose"],["Dusty Berry","#9E4E67","dusty berry"],["Muted Raspberry","#A65571","muted raspberry"],["Fig Pink","#B06E80","fig rose"]],
+          "Oranges & Yellows": [["Soft Primrose-Sand","#E3DCAD","muted yellow"],["Dusty Rose-Coral","#C97F84","dusty coral"],["Champagne Flax","#D8CFB8","flax"],["Faded Apricot-Rose","#D49B96","muted rose peach"],["Warm Silver-Wheat","#CEC6B0","wheat"]],
+          "Greens": [["Dusty Sage","#859E91","dusty sage"],["Eucalyptus","#6B8A7E","eucalyptus"],["Soft Celadon","#9BB5A8","celadon"],["Muted Sea-Pine","#466A65","muted pine"],["Smoky Jade","#5E8A82","smoky jade"]],
+          "Blues & Navies": [["Steel Blue","#5E7991","steel blue"],["Slate Teal","#486E7A","slate teal"],["Dusty Denim","#6B8299","dusty blue"],["Stormy Blue-Gray","#55687A","storm blue"],["Muted Periwinkle","#757FA3","muted periwinkle"]],
+          "Purples & Berries": [["Dusty Lavender","#9686A8","dusty lavender"],["Muted Aubergine","#61415A","aubergine"],["Smoky Raisin","#6C4B5E","raisin"],["Heather Plum","#7F6282","heather purple"],["Dusk Mauve","#8F738A","dusk mauve"]]
+        })
+      },
+
+      true_autumn: {
+        id: "true_autumn",
+        name: "True Autumn",
+        family: "Autumn",
+        isHome: true,
+        undertone: "100% Warm (Pheomelanin / Carotene)",
+        value: "Medium-Deep to Deep",
+        chroma: "Rich, Earthy & Complex (Shaded + Softened + Foliage Brights)",
+        skinType: "Opaque, velvety warm skin ('Autumn Forest') that absorbs rich earthy depth",
+        flows: ["warm_autumn", "soft_autumn", "deep_autumn"],
+        cheater: "warm_autumn",
+        noGo: "true_winter",
+        metals: "18k Rich Yellow Gold, Antique Gold, Bronze, Burnished Brass, Copper (Avoid icy silver/platinum)",
+        betterThanBlack: "Dark Chocolate Brown (#3B2314) or Deep Forest Teal-Navy (#1C3B47)",
+        groundingRule: "Rich tactile layering (tweeds, suede, cashmere, linen) anchored in dark chocolate, heavy cream, moss, and spicy red-orange.",
+        hairGuide: {
+          rule: "Honor your depth! Rich chocolate brunette, auburn, chestnut, copper-mahogany within ±2 levels. NEVER go blonde.",
+          askFor: "Rich chocolate-chestnut gloss, warm auburn lowlights, toasted cinnamon dimension.",
+          avoid: "Blonde highlights (strips Autumn's required depth!), ash toner, blue-black.",
+          grayTransition: "Warm pewter-bronze & creamy oyster-gold gray."
+        },
+        makeupGuide: {
+          blush: "Terracotta, Spiced Apricot, Warm Brick-Peach (never baby pink!).",
+          lipstick: "Spicy Tomato Red, Brick, Terracotta Nude, Cinnamon-Rust.",
+          prints: "Tortoiseshell, leopard/animal print, paisley, rich plaids, woodland textures."
+        },
+        anchors: { white: "Heavy Cream", darkNeutral: "Dark Chocolate Brown", eyeEnhancer: "Moss / Peacock Teal", pop: "Spicy Tomato Red" },
+        executive: ["Warm Deep Teal-Navy (#1D3B4F)", "Heavy Cream (#F3E5C8)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Heavy Cream","#F3E5C8","heavy cream"],["Raw Silk","#EDE0C4","raw silk"],["Warm Oyster","#E6D7B9","warm oyster"],["Eggshell Gold","#F0DFBD","eggshell"],["Oat Cream","#E5D2AF","oatmeal cream"]],
+          "Dark Neutrals (Better Than Black)": [["Dark Chocolate","#3B2314","dark chocolate brown"],["Espresso Bean","#2F1C10","espresso brown"],["Dark Olive-Bark","#3C3A22","dark olive"],["Warm Deep Teal-Navy","#1D3B4F","warm navy"],["Mahogany Brown","#4E2718","mahogany"]],
+          "Mid Neutrals": [["Rich Camel","#B8864B","camel"],["Suede Tan","#A3723E","suede tan"],["Toasted Cinnamon","#8F582A","cinnamon brown"],["Khaki Olive","#8C7D4B","olive khaki"],["Warm Fawn","#9E8264","fawn"]],
+          "Reds & Pinks": [["Spicy Tomato Red","#C83822","tomato red"],["Brick Red","#A63222","brick red"],["Terracotta","#C45A38","terracotta"],["Paprika","#B33D26","paprika red"],["Warm Rust-Coral","#CC5F43","warm coral rust"]],
+          "Oranges & Yellows": [["Burnt Orange","#C8531B","burnt orange"],["Pumpkin Spice","#D96B27","pumpkin"],["Mustard Harvest Gold","#C9961A","mustard gold"],["Ochre","#B8841E","ochre"],["Amber Honey","#D48E24","amber"]],
+          "Greens": [["Moss Green","#5F7332","moss green"],["Forest Olive","#435929","olive green"],["Avocado","#6D8238","avocado green"],["Deep Pine-Olive","#2D4A32","forest green"],["Loden Green","#4F5D34","loden"]],
+          "Blues & Navies": [["Peacock Teal","#17686D","peacock teal"],["Deep Mallard","#16535B","mallard teal"],["Warm Petrol","#235264","petrol blue"],["Aged Turquoise","#2D8685","dark turquoise"],["Marine Teal","#1E4B5C","marine teal"]],
+          "Purples & Berries": [["Rich Eggplant","#4C2640","eggplant"],["Warm Aubergine","#5C2B45","aubergine"],["Spiced Plum","#73334E","warm plum"],["Cranberry Rust","#8E2D3A","warm cranberry"],["Mulberry Wine","#68293E","mulberry"]]
+        })
+      },
+
+      warm_autumn: {
+        id: "warm_autumn",
+        name: "Warm Autumn",
+        family: "Autumn",
+        isHome: false,
+        undertone: "100% Warm (Autumn → Spring Flow)",
+        value: "Medium",
+        chroma: "Golden, Toasted & Warm-Earthy",
+        skinType: "Golden-warm opaque skin needing slightly lighter, sunnier warmth than True Autumn",
+        flows: ["true_autumn", "warm_spring", "soft_autumn"],
+        cheater: "warm_spring",
+        noGo: "cool_winter",
+        metals: "18k & 14k Yellow Gold, Burnished Copper, Brass",
+        betterThanBlack: "Coffee Chestnut (#4A2C18) or Warm Petrol Navy (#1F4459)",
+        groundingRule: "Sunlit harvest palette — combine golden camel, coffee, olive, pumpkin, and teal.",
+        hairGuide: {
+          rule: "Copper, auburn, golden chestnut, warm medium tortoiseshell brown within ±2 levels.",
+          askFor: "Copper-gold gloss, chestnut-honey warmth, cinnamon dimension.",
+          avoid: "Cool ash brown, icy platinum, stark black.",
+          grayTransition: "Warm flaxen-gold silver."
+        },
+        makeupGuide: {
+          blush: "Warm Apricot-Terracotta, Cinnamon Peach, Golden Bronze-Blush.",
+          lipstick: "Spiced Coral, Terracotta, Warm Brick-Orange, Cinnamon Nude.",
+          prints: "Warm paisleys, autumnal florals, herringbone, equestrian leather accents."
+        },
+        anchors: { white: "Golden Cream", darkNeutral: "Coffee Chestnut", eyeEnhancer: "Warm Jade-Teal", pop: "Persimmon Rust" },
+        executive: ["Warm Petrol Navy (#1F4459)", "Golden Cream (#F5E6C4)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Golden Cream","#F5E6C4","golden cream"],["Cornsilk","#F7E9C6","cornsilk"],["Warm Linen","#EAD9B7","warm linen"],["Sesame Cream","#E7D4AD","sesame"],["Soft Honey-Buff","#EED6A4","buff"]],
+          "Dark Neutrals (Better Than Black)": [["Coffee Chestnut","#4A2C18","coffee brown"],["Cinnamon Bark","#5E381E","cinnamon brown"],["Bronze Umber","#544021","umber"],["Warm Petrol Navy","#1F4459","petrol navy"],["Russet Brown","#6B381E","russet"]],
+          "Mid Neutrals": [["Golden Tan","#C49252","golden tan"],["Caramel","#B87B3E","caramel"],["Saddle Leather","#9B6634","saddle"],["Golden Olive-Khaki","#9B884B","warm khaki"],["Toasted Almond","#B89872","almond tan"]],
+          "Reds & Pinks": [["Bittersweet Red","#D14628","warm red"],["Coral-Rust","#D86042","coral rust"],["Spiced Salmon","#E3785E","warm salmon"],["Terra-Rose","#C46452","terracotta rose"],["Cinnamon Red","#B53D26","cinnamon red"]],
+          "Oranges & Yellows": [["Persimmon","#E06824","persimmon"],["Marigold Ochre","#DC9E1F","marigold"],["Butternut Squash","#D9822B","squash orange"],["Goldenrod","#E3AF24","goldenrod"],["Curry Gold","#C4911C","curry yellow"]],
+          "Greens": [["Olive Moss","#6F8534","olive moss"],["Warm Jade","#2A8A6C","warm jade"],["Chartreuse Moss","#8BA32F","moss lime"],["Avocado Leaf","#5A7530","avocado"],["Pea Shoot","#789B42","warm green"]],
+          "Blues & Navies": [["Deep Turquoise","#228E8D","deep turquoise"],["Teal River","#1F7278","warm teal"],["Lagoon Petrol","#276172","petrol"],["Warm Teal-Aqua","#39A09D","teal aqua"],["Warm Slate-Teal","#3C6878","teal blue"]],
+          "Purples & Berries": [["Warm Mulberry","#7A3656","mulberry"],["Spiced Orchid-Plum","#8A496B","warm plum"],["Fig Wine","#6B324B","fig"],["Copper-Berry","#A84448","berry rust"],["Warm Raisin","#5E3142","raisin"]]
+        })
+      },
+
+      soft_autumn: {
+        id: "soft_autumn",
+        name: "Soft Autumn",
+        family: "Autumn",
+        isHome: false,
+        undertone: "Neutral-Warm (Autumn → Summer Muted Flow)",
+        value: "Medium (Requires Non-Blonde Brunette/Dark-Blonde-Brown Depth)",
+        chroma: "Muted, Earthy & Cashmere-Soft",
+        skinType: "Neutral-warm opaque skin with low-to-medium contrast and velvety softness",
+        flows: ["true_autumn", "soft_summer", "warm_autumn"],
+        cheater: "soft_summer",
+        noGo: "bright_winter",
+        metals: "Brushed Champagne Gold, Antique Matte Gold, Brushed Rose Gold, Soft Brass",
+        betterThanBlack: "Smoky Espresso (#4A3B32) or Muted Petrol Navy (#2C4857)",
+        groundingRule: "Quiet luxury tonal warmth — layer oatmeal, warm greige, sage olive, and terracotta-rose in matte textures.",
+        hairGuide: {
+          rule: "Soft neutral-warm brunette, golden-ash bronde, light chestnut within ±2 levels (avoid high-bleach blonde).",
+          askFor: "Toasted fawn brunette, soft caramel-beige lowlights, natural lived-in warmth.",
+          avoid: "Bleached platinum blonde (washes out Autumn structure), neon copper, jet black.",
+          grayTransition: "Warm oatmeal-silver & champagne-taupe."
+        },
+        makeupGuide: {
+          blush: "Terracotta-Rose, Warm Tawny Peach, Soft Cinnamon-Mauve.",
+          lipstick: "Warm Rosewood, Chai Nude, Soft Brick-Rose, Spiced Fig.",
+          prints: "Soft herringbone, muted botanicals, suede/linen textures, subtle animal print."
+        },
+        anchors: { white: "Oatmeal Cream", darkNeutral: "Smoky Espresso", eyeEnhancer: "Sage Olive", pop: "Terracotta Rose" },
+        executive: ["Muted Petrol Navy (#2C4857)", "Oatmeal Cream (#EFE5D4)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Oatmeal Cream","#EFE5D4","oatmeal"],["Flaxen Linen","#E8DCC7","linen"],["Warm Alabaster","#F2ECE1","warm off white"],["Almond Bisque","#EBD9C3","bisque"],["Parchment Mist","#E4D8C5","parchment"]],
+          "Dark Neutrals (Better Than Black)": [["Smoky Espresso","#4A3B32","espresso"],["Umber Taupe","#5A4A3F","dark taupe"],["Muted Petrol Navy","#2C4857","petrol navy"],["Olive Charcoal","#464A3B","dark olive"],["Cocoa Bark","#5C463B","cocoa brown"]],
+          "Mid Neutrals": [["Warm Greige","#AFA496","warm greige"],["Fawn Taupe","#9C8A78","fawn"],["Cashmere Camel","#C2A682","soft camel"],["Khaki Sage-Tan","#A39878","khaki"],["Sandstone","#C9B79C","sandstone"]],
+          "Reds & Pinks": [["Terracotta Rose","#C26B5E","terracotta rose"],["Dusty Coral","#D17D6F","dusty coral"],["Warm Rosewood","#A85B58","rosewood"],["Muted Salmon","#D99282","soft salmon"],["Spiced Blush","#DDA396","warm blush"]],
+          "Oranges & Yellows": [["Muted Mustard","#C7A246","muted mustard"],["Soft Ochre","#C49A52","ochre"],["Warm Wheat","#DEC484","wheat yellow"],["Apricot Clay","#D48C66","apricot clay"],["Honeydew Gold","#DFCE8E","soft gold"]],
+          "Greens": [["Sage Olive","#7F916B","sage green"],["Artichoke Green","#697D58","artichoke"],["Muted Moss","#738252","moss"],["Celadon Olive","#96AA86","celadon"],["Eucalyptus Warm","#6D8A7B","eucalyptus"]],
+          "Blues & Navies": [["Dusty Teal","#3F7478","dusty teal"],["Slate Turquoise","#548B8E","slate turquoise"],["Muted Duck Egg","#7CA6A6","duck egg blue"],["Warm Storm Blue","#486878","muted blue"],["Sea-Stone Teal","#5C888C","sea teal"]],
+          "Purples & Berries": [["Muted Fig","#754A59","fig"],["Warm Mauve-Plum","#8A5D6E","warm mauve"],["Dusty Aubergine","#613E4D","aubergine"],["Damson Rose","#995866","damson"],["Heather Berry-Warm","#8D5B66","muted berry"]]
+        })
+      },
+
+      deep_autumn: {
+        id: "deep_autumn",
+        name: "Deep Autumn",
+        family: "Autumn",
+        isHome: false,
+        undertone: "Neutral-Warm (Autumn → Winter Deep Flow)",
+        value: "Deep (Low Value + High Richness)",
+        chroma: "Rich, Bold & Earthy-Dramatic",
+        skinType: "Deep or high-contrast neutral-warm coloring anchored in Autumn earthiness",
+        flows: ["true_autumn", "deep_winter", "warm_autumn"],
+        cheater: "deep_winter",
+        noGo: "light_summer",
+        metals: "18k Gold, Burnished Bronze, Antique Brass (Can mix dark gunmetal/oxidized silver)",
+        betterThanBlack: "Blackened Espresso (#241710) or Midnight Mallard Navy (#132D3E) (Can wear textured black)",
+        groundingRule: "Anchor outfits in deep espresso, midnight teal, or oxblood paired with warm parchment or burnished gold.",
+        hairGuide: {
+          rule: "Deep espresso, dark chocolate, rich dark auburn, warm off-black within ±2 levels.",
+          askFor: "Espresso gloss, dark cacao richness, subtle bronze-chestnut ribboning.",
+          avoid: "Blonde highlights, light caramel that washes out contrast, icy gray-ash.",
+          grayTransition: "Striking espresso-and-warm-pewter salt-and-pepper."
+        },
+        makeupGuide: {
+          blush: "Spiced Berry-Bronze, Deep Terracotta, Toasted Fig.",
+          lipstick: "Oxblood, Chili Pepper Red, Rich Brick, Espresso-Berry.",
+          prints: "Bold animal prints, deep baroque/paisley, high-depth leather/suede contrast."
+        },
+        anchors: { white: "Warm Parchment Cream", darkNeutral: "Blackened Espresso", eyeEnhancer: "Abyssal Peacock Teal", pop: "Chili Oxblood Red" },
+        executive: ["Midnight Teal-Navy (#142E42)", "Warm Parchment Cream (#F2E6CE)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Warm Parchment","#F2E6CE","parchment cream"],["Rich Ivory","#F5EAD4","ivory"],["Creamy Sand","#E6D5B8","sand cream"],["Warm Putty","#DDD0BC","warm putty"],["Champagne Gold-Tint","#EAD8B5","champagne"]],
+          "Dark Neutrals (Better Than Black)": [["Blackened Espresso","#241710","espresso"],["Bitter Chocolate","#331F14","dark chocolate"],["Midnight Teal-Navy","#142E42","dark navy"],["Charcoal Bronze","#2E2A24","charcoal brown"],["Black Olive","#282B1D","black olive"]],
+          "Mid Neutrals": [["Dark Camel","#A67843","dark camel"],["Cognac Saddle","#8A5429","cognac"],["Toasted Walnut","#704A2E","walnut"],["Olive Bronze","#6E6338","olive bronze"],["Warm Taupe-Stone","#877564","warm taupe"]],
+          "Reds & Pinks": [["Chili Pepper Red","#B8291E","chili red"],["Oxblood","#7A1C1C","oxblood"],["Deep Terra-Red","#A83A28","brick red"],["Pomegranate Warm","#9E2A3B","pomegranate"],["Warm Guava-Coral","#C95848","deep coral"]],
+          "Oranges & Yellows": [["Burnt Sienna","#B8481C","burnt sienna"],["Rust Copper","#A6421C","rust"],["Deep Harvest Gold","#BD8A16","deep gold"],["Turmeric","#C9831A","turmeric"],["Spiced Amber","#B56A1E","amber"]],
+          "Greens": [["Hunter Pine","#1C4A32","hunter green"],["Deep Forest Olive","#2D4722","dark olive"],["Emerald Moss","#1F6343","forest emerald"],[" Cypress Green","#35542C","cypress"],["Jungle Jade","#1C6B56","deep jade"]],
+          "Blues & Navies": [["Abyssal Teal","#0F4D56","deep teal"],["Peacock Jewel","#136872","peacock"],["Midnight Cobalt-Teal","#1A3F63","dark teal blue"],["Mallard Blue","#1B5868","mallard"],["Deep Turquoise","#1E7F82","dark turquoise"]],
+          "Purples & Berries": [["Blackened Raisin","#3D1D30","raisin"],["Deep Aubergine","#4A1F3A","aubergine"],["Plum Wine","#662344","plum wine"],["Blackberry Warm","#542038","blackberry"],["Byzantium","#732A54","deep berry"]]
+        })
+      },
+
+      true_winter: {
+        id: "true_winter",
+        name: "True Winter",
+        family: "Winter",
+        isHome: true,
+        undertone: "100% Cool (Eumelanin / Hemoglobin)",
+        value: "Deep & High Contrast (Dark + Icy Light)",
+        chroma: "High Clarity & Jewel Saturation (Cool + Black / Icy Tints)",
+        skinType: "High-contrast cool complexion harmonized by untouched snow white, jet black & jewel box hues",
+        flows: ["cool_winter", "bright_winter", "deep_winter"],
+        cheater: "cool_winter",
+        noGo: "true_autumn",
+        metals: "Platinum, Bright White Gold, Mirror Silver, Diamonds (Avoid yellow/antique gold)",
+        betterThanBlack: "Pure Jet Black (#111215) & True Midnight Navy (#111E38) — You OWN Jet Black!",
+        groundingRule: "Crisp architectural color-blocking: pair pure black, optic white, or midnight navy with one saturated jewel or icy tint.",
+        hairGuide: {
+          rule: "Deep cool espresso, blue-black, dark cool ash brunette within ±2 levels. Natural blondes cannot be Winters.",
+          askFor: "Glossy espresso-black, cool dark brunette gloss, zero warmth.",
+          avoid: "Golden/caramel highlights, blonde balayage (sacrifices the face!), copper/auburn.",
+          grayTransition: "Striking icy snow-white and gleaming silver."
+        },
+        makeupGuide: {
+          blush: "Cool Berry, Crisp Rose-Pink, Plum Wine (sheered out).",
+          lipstick: "Russian Blue-Red, True Crimson, Cool Fuchsia, Deep Berry.",
+          prints: "Crisp black-and-white geometrics, bold stripes, houndstooth, architectural color blocks."
+        },
+        anchors: { white: "Optic Pure White", darkNeutral: "Pure Jet Black", eyeEnhancer: "Royal Cobalt / Emerald", pop: "Russian Blue-Red" },
+        executive: ["True Midnight Navy (#111E38)", "Optic Pure White (#FAFBFD)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Optic Pure White","#FAFBFD","pure white"],["Icy Pink","#F7DFEC","icy pink"],["Icy Blue","#E0EEFA","icy blue"],["Icy Violet","#EAE4F8","icy violet"],["Icy Lemon","#F7F7C6","icy yellow"]],
+          "Dark Neutrals (Better Than Black)": [["Pure Jet Black","#111215","jet black"],["True Midnight Navy","#111E38","midnight navy"],["Dark Charcoal","#2B3038","dark charcoal"],["Cool Ink","#1B2432","ink blue"],[" Raven Graphite","#373D47","graphite"]],
+          "Mid Neutrals": [["Cool Steel Gray","#707882","steel gray"],["Icy Silver-Gray","#B8C0CA","silver gray"],["Slate Charcoal","#505862","charcoal"],[" Platinum Mist","#D2D8E0","light gray"],["Cool Ash-Taupe","#69656B","cool gray taupe"]],
+          "Reds & Pinks": [["Russian Blue-Red","#B80F2E","blue red"],["True Crimson","#9E0E34","crimson"],["Shocking Magenta","#D6186E","magenta"],["Hot Fuchsia","#C91E63","fuchsia"],["Ruby Wine","#851233","ruby"]],
+          "Oranges & Yellows": [["Crisp Lemon","#F5E627","cool lemon yellow"],["Icy Canary","#F7F28C","pale lemon"],["Electric Cerise","#DE1F5A","cerise"],[" Frost White-Silver","#EAEFF5","silver white"],["Neon Rose-Red","#E02158","rose red"]],
+          "Greens": [["True Jewel Emerald","#007A53","emerald green"],["Deep Pine","#0B4F3F","pine green"],["Cool Viridian","#0E6B58","viridian"],["Icy Mint","#C8EFE8","icy mint"],["Spruce Jewel","#10594E","dark emerald"]],
+          "Blues & Navies": [["Royal Cobalt","#0047AB","cobalt blue"],["True Sapphire","#0F3B82","sapphire"],["Electric Royal","#1258DC","royal blue"],["Arctic Cyan","#0088C2","arctic blue"],["Deep Indigo","#1D2F6F","indigo"]],
+          "Purples & Berries": [["Royal Purple","#522380","royal purple"],["Deep Violet","#431C6E","deep violet"],["Vivid Amethyst","#6D2DA8","amethyst"],["Blackberry Jewel","#4D1645","blackberry"],["Cool Boysenberry","#7D1956","boysenberry"]]
+        })
+      },
+
+      cool_winter: {
+        id: "cool_winter",
+        name: "Cool Winter",
+        family: "Winter",
+        isHome: false,
+        undertone: "100% Cool (Winter → Summer Flow)",
+        value: "Medium-Deep to Deep",
+        chroma: "Crisp, Icy-to-Jewel Cool",
+        skinType: "Pure cool complexion with crisp contrast, slightly softer than True Winter",
+        flows: ["true_winter", "cool_summer", "deep_winter"],
+        cheater: "cool_summer",
+        noGo: "warm_autumn",
+        metals: "Platinum, White Gold, Polished Silver, Icy Rhodium",
+        betterThanBlack: "Blue-Black (#141923) or Deep Sapphire Navy (#14284B) (Plus Jet Black)",
+        groundingRule: "Pair icy tints (icy blue, snow white, icy rose) directly against deep navy, charcoal, or sapphire.",
+        hairGuide: {
+          rule: "Cool dark ash brown, espresso-ash, silver-streaked dark brunette within ±2 levels.",
+          askFor: "Cool espresso gloss, ash-brunette tone, zero red/gold.",
+          avoid: "Warm chestnut, golden balayage, copper.",
+          grayTransition: "Brilliant platinum-silver and snow white."
+        },
+        makeupGuide: {
+          blush: "Cool Rose-Berry, Icy Plum, Cranberry Flush.",
+          lipstick: "Cool Crimson, Raspberry Wine, Blue-Red, Plum-Berry.",
+          prints: "Crisp houndstooth, navy/white stripes, cool geometric florals."
+        },
+        anchors: { white: "Crisp Snow White", darkNeutral: "Blue-Black / Deep Sapphire Navy", eyeEnhancer: "Electric Sapphire", pop: "Crimson Berry" },
+        executive: ["Deep Sapphire Navy (#14284B)", "Crisp Snow White (#F8FAFD)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Crisp Snow White","#F8FAFD","snow white"],["Icy Rose","#F5DFEB","icy rose"],["Frost Blue","#DFECF9","frost blue"],["Icy Lilac","#E9E3F7","icy lilac"],["Silver Frost","#E1E6EE","silver white"]],
+          "Dark Neutrals (Better Than Black)": [["Blue-Black","#141923","blue black"],["Deep Sapphire Navy","#14284B","sapphire navy"],["Cool Charcoal","#2F3640","charcoal"],["Gunmetal Ink","#242B35","gunmetal"],["Dark Plum-Ink","#2E2036","dark plum"]],
+          "Mid Neutrals": [["Cool Pewter","#67707A","pewter"],["Silver Flannel","#8D96A0","cool gray"],["Ash Slate","#545E6B","slate"],["Icy Platinum","#C2C9D2","platinum gray"],["Cool Mink-Gray","#7A747C","cool taupe"]],
+          "Reds & Pinks": [["Crimson Berry","#AD1446","crimson berry"],["Vivid Fuchsia","#C9246B","fuchsia"],["Cool Ruby","#96143A","ruby red"],["Magenta Rose","#D13878","magenta"],["Cool Cerise","#DE4B84","cerise"]],
+          "Oranges & Yellows": [["Icy Lemon","#F4F2B6","icy lemon"],["Cool Lemon-Frost","#EFEBA2","cool yellow"],["Hot Rose","#D92B6B","hot rose"],["Icy Pink-Champagne","#EFE7EC","pink ice"],["Berry Sorbet","#C73C70","berry"]],
+          "Greens": [["Cool Sea-Emerald","#0A7E68","emerald"],["Deep Spruce","#125852","spruce"],["Jewel Pine","#0D4F45","pine"],["Cool Viridian-Teal","#14736E","cool teal"],["Icy Aqua","#BCEBE7","icy aqua"]],
+          "Blues & Navies": [["Electric Sapphire","#144CA6","sapphire"],["True Royal","#1A56BA","royal blue"],["Cool Cerulean","#1B74A8","cerulean"],["Icy Periwinkle","#859CE0","icy periwinkle"],["Deep Cobalt","#113A85","cobalt"]],
+          "Purples & Berries": [["Deep Cool Violet","#4C247D","deep violet"],["Cool Boysenberry","#781D56","boysenberry"],["Royal Amethyst","#683599","amethyst"],["Plum Jewel","#5E2163","plum"],["Vivid Orchid-Cool","#9C388C","cool orchid"]]
+        })
+      },
+
+      bright_winter: {
+        id: "bright_winter",
+        name: "Bright Winter",
+        family: "Winter",
+        isHome: false,
+        undertone: "Neutral-Cool (Winter → Spring Bright Flow)",
+        value: "High Contrast (Dark Hair + Bright Eyes + Clear Skin)",
+        chroma: "Extreme Crystalline Brilliance",
+        skinType: "High-contrast, translucent/reflective neutral-cool skin with striking jewel eyes",
+        flows: ["true_winter", "bright_spring", "cool_winter"],
+        cheater: "bright_spring",
+        noGo: "soft_autumn",
+        metals: "Mirror Platinum, White Gold, Diamonds (Can mix high-shine yellow gold accents)",
+        betterThanBlack: "Glossy Jet Black (#0E0F12) & Electric Midnight Navy (#10224D)",
+        groundingRule: "High-voltage contrast: pair stark white or jet black with electric cyan, hot pink, emerald, or ruby.",
+        hairGuide: {
+          rule: "Keep maximum shine and dark contrast! Glossy jet black, dark espresso, crisp silver-white.",
+          askFor: "Clear glass-hair shine treatment, cool-neutral espresso depth.",
+          avoid: "Lightening hair to blonde (destroys high contrast!), dusty matte ash.",
+          grayTransition: "Dazzling mirror-silver & stark snow white."
+        },
+        makeupGuide: {
+          blush: "Clear Hot Pink, Cool Poppy-Berry, Vivid Rose.",
+          lipstick: "True Ruby Scarlet, Neon Fuchsia, Glossy Crimson, Bright Berry.",
+          prints: "High-contrast graphic prints, bold abstract art motifs, sharp black/white + neon."
+        },
+        anchors: { white: "Stark Pure White", darkNeutral: "Glossy Jet Black", eyeEnhancer: "Electric Cyan / Cobalt", pop: "Neon Hot Pink / Ruby" },
+        executive: ["Electric Midnight Navy (#10224D)", "Stark Pure White (#FFFFFF)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Stark Pure White","#FFFFFF","pure white"],["Ice Crystal Blue","#E3F4FE","icy blue"],["Icy Magenta-Tint","#FCE0F2","icy pink"],["Icy Lemon-Crystal","#FAF9C8","icy yellow"],["Diamond Mist","#EDF1F7","silver white"]],
+          "Dark Neutrals (Better Than Black)": [["Glossy Jet Black","#0E0F12","jet black"],["Electric Midnight Navy","#10224D","bright navy"],["Dark Graphite","#282C34","graphite"],["Ink Charcoal","#1E222B","dark charcoal"],["Deep Carbon","#333842","carbon gray"]],
+          "Mid Neutrals": [["Clear Silver","#B5BDC8","silver"],["Crisp Steel","#747D88","steel gray"],["Clear Dove","#9CA4B0","clear gray"],["Cool Taupe-Stone","#7E7A80","clear taupe"],["Platinum","#D5DCE4","platinum"]],
+          "Reds & Pinks": [["True Ruby Scarlet","#D60F2A","scarlet ruby"],["Neon Hot Pink","#FF1476","hot pink"],["Shocking Fuchsia","#E0117F","shocking pink"],["Electric Crimson","#C40C38","crimson"],["Vivid Cerise","#F2246B","cerise"]],
+          "Oranges & Yellows": [["Clear Lemon Yellow","#FCE300","bright lemon"],["Electric Canary","#FFEA28","canary"],["Dragonfruit Pink-Red","#F5285B","dragonfruit"],["Icy Citrine","#F5F396","icy yellow"],["Crystal Silver","#E4E8EE","silver"]],
+          "Greens": [["Vivid Emerald","#009E60","vivid emerald"],["Malachite Jewel","#00B578","malachite"],["Kelly Jewel","#00A84F","bright green"],["Electric Teal-Green","#009B8A","teal green"],["Icy Peppermint","#BEF5E8","icy mint"]],
+          "Blues & Navies": [["Electric Cyan","#00A6ED","cyan"],["Ultramarine Cobalt","#0046D5","ultramarine"],["Turquoise Jewel","#00B8C8","bright turquoise"],["Sapphire Flash","#0D3FA8","sapphire"],["Electric Periwinkle","#3F54E0","periwinkle"]],
+          "Purples & Berries": [["Vivid Amethyst","#7828C8","vivid purple"],["Electric Violet","#5B21B6","electric violet"],["Magenta Orchid","#C81EB8","magenta purple"],["Bright Boysenberry","#9E1468","boysenberry"],["Royal Iris","#4933C4","iris"]]
+        })
+      },
+
+      deep_winter: {
+        id: "deep_winter",
+        name: "Deep Winter",
+        family: "Winter",
+        isHome: false,
+        undertone: "Neutral-Cool (Winter → Autumn Deep Flow)",
+        value: "Deep (Low Value + Rich Contrast)",
+        chroma: "Deep, Velvety-Crisp Jewel Saturation",
+        skinType: "Deep or rich neutral-cool coloring (often olive, cool-tan, or high-contrast fair-to-deep)",
+        flows: ["true_winter", "deep_autumn", "cool_winter"],
+        cheater: "deep_autumn",
+        noGo: "light_spring",
+        metals: "Polished Silver, White Gold, Gunmetal, Platinum (Can mix subtle burnished gold)",
+        betterThanBlack: "Jet Black (#121317), Blackberry Navy (#151F38) & Deep Charcoal (#262A32)",
+        groundingRule: "Rich nocturnal drama — anchor with black, charcoal, or midnight navy + baccarat burgundy, pine, or prussian blue.",
+        hairGuide: {
+          rule: "Raven black, deep espresso-cool, dark cacao within ±2 levels.",
+          askFor: "Deep espresso-black gloss, cool dark cacao richness.",
+          avoid: "Caramel/blonde lightening (flattens bone structure), orange-copper.",
+          grayTransition: "Dramatic charcoal-pewter and crisp silver-white."
+        },
+        makeupGuide: {
+          blush: "Plum Wine, Cool Berry, Deep Rose-Fig.",
+          lipstick: "Baccarat Burgundy, Deep Crimson, Blackberry, Cool Rosewood-Berry.",
+          prints: "Rich jewel-toned jacquards, dark plaids, dramatic dark-ground florals & geometrics."
+        },
+        anchors: { white: "Soft Pure White", darkNeutral: "Jet Black / Blackberry Navy", eyeEnhancer: "Dark Viridian Pine", pop: "Baccarat Burgundy" },
+        executive: ["Blackberry Navy (#151F38)", "Soft Pure White (#F5F6F8)"],
+        swatches: mkSwatches({
+          "Whites & Lights": [["Soft Pure White","#F5F6F8","soft pure white"],["Icy Dove","#E5E8EE","icy gray"],["Frost Berry-Tint","#F0E2EA","icy berry"],["Cool Stone-White","#EAEAE8","stone white"],["Icy Periwinkle-White","#E3E7F4","ice blue"]],
+          "Dark Neutrals (Better Than Black)": [["Jet Black","#121317","jet black"],["Blackberry Navy","#151F38","dark navy"],["Deep Charcoal","#262A32","deep charcoal"],["Cool Espresso-Black","#261E21","espresso black"],["Midnight Pewter","#323741","dark pewter"]],
+          "Mid Neutrals": [["Flannel Charcoal","#4E545E","charcoal"],["Cool Taupe-Brown","#665B5F","cool dark taupe"],["Gunmetal","#5C636E","gunmetal"],["Ash Granite","#7D838D","granite gray"],["Silvered Stone","#A6ACB5","silver gray"]],
+          "Reds & Pinks": [["Baccarat Burgundy","#73122A","burgundy"],["Deep Crimson","#991230","crimson"],["Ruby Garnet","#85162E","garnet red"],["Cool Pomegranate","#AD1D42","pomegranate"],["Deep Fuchsia-Rose","#B52260","deep fuchsia"]],
+          "Oranges & Yellows": [["Icy Citron","#EFEBA8","icy yellow"],["Cranberry Cerise","#A81C48","cranberry"],[" Sangria Red","#7E1934","sangria"],["Silvered Pewter-Ice","#D5D9E0","silver"],["Mulberry Rose-Deep","#9E2B58","mulberry"]],
+          "Greens": [["Deep Forest Pine","#0C4234","forest pine"],["Dark Viridian","#0F5E4E","viridian"],["Jewel Hunter","#14523D","hunter green"],["Abyssal Emerald","#0A6B50","deep emerald"],["Dark Mallard Teal","#0E4D58","dark teal"]],
+          "Blues & Navies": [["Prussian Blue","#10345C","prussian blue"],["Midnight Cobalt","#12387A","midnight cobalt"],["Deep Sapphire","#164488","sapphire"],["Dark Petrol-Cool","#174963","cool petrol"],["Indigo Night","#1F2A5E","indigo"]],
+          "Purples & Berries": [["Blackened Plum","#381733","blackened plum"],["Deep Aubergine","#451A3E","aubergine"],["Imperial Purple","#4A206E","imperial purple"],["Mulberry Wine","#6B1D4A","mulberry"],["Damson Jewel","#5C1F4C","damson"]]
+        })
+      }
+    };
+
+    const SEASON_ORDER = [
+      "true_spring", "warm_spring", "light_spring", "bright_spring",
+      "true_summer", "cool_summer", "light_summer", "soft_summer",
+      "true_autumn", "warm_autumn", "soft_autumn", "deep_autumn",
+      "true_winter", "cool_winter", "bright_winter", "deep_winter"
+    ];
+
+    const CCRS_SIGNALS = [
+      { id: "focal", title: "1. Face First (Focal Hierarchy)", desc: "Eye rests directly on your eyes instead of darting to the drape." },
+      { id: "tone", title: "2. Healthy Glow vs. Gray/Sallow", desc: "No gray pallor (cool clash) or jaundiced yellow film (warm clash)." },
+      { id: "jaw", title: "3. Jawline & Cheekbone Lift", desc: "Lower face looks sculpted & lifted rather than heavy or drooping." },
+      { id: "shadows", title: "4. Under-Eye & Fold Erasure", desc: "Dark circles and nasolabial lines soften and recede." },
+      { id: "clarity", title: "5. Surface Redness Calms", desc: "Blemishes, rosacea, and uneven patches smooth out." },
+      { id: "sparkle", title: "6. Eye Whites & Teeth Brighten", desc: "Sclera looks clearer, iris twinkles, teeth appear whiter." }
+    ];
+
+    // =========================================================================
+    // 2. MULTI-PERSON PROFILE ENGINE (INDEXEDDB + LOCALSTORAGE FALLBACK)
+    // =========================================================================
+    const STORAGE_META_KEY = "color_countess_profiles_meta_v2";
+    const LEGACY_STORAGE_KEY = "color_countess_diy_studio_v1";
+    const IDB_NAME = "ColorCountessStudioDB";
+    const IDB_STORE = "profiles";
+
+    function createBlankProfile(id, name, defaultSeason = "cool_summer") {
+      return {
+        id,
+        name,
+        wbGains: [1, 1, 1],
+        tempShift: 0,
+        expShift: 0,
+        ovalEnabled: true,
+        oval: { x: 50, y: 50, w: 22, h: 32 },
+        hairGate: "none",
+        eliminatedSeasons: [],
+        round1Votes: {},
+        winningUndertone: "warm",
+        round2Votes: {},
+        winningHome: "true_autumn",
+        round3Votes: {},
+        lockedSeason: defaultSeason,
+        passportSeason: defaultSeason,
+        showFaceOnSwatches: true,
+        favorites: {},
+        cutoutDataUrl: "",
+        rawSourceDataUrl: ""
+      };
+    }
+
+    let profilesMap = {
+      matt: createBlankProfile("matt", "Matt", "deep_autumn"),
+      wander: createBlankProfile("wander", "Wander", "deep_winter")
+    };
+    let activeProfileId = "matt";
+    let duoPartnerProfileId = "wander";
+    let profileEditorMode = ""; // 'new' | 'rename' | ''
+
+    const state = {
+      activeTab: "studio",
+      // Studio Image & WB
+      wbGains: [1, 1, 1],
+      tempShift: 0,
+      expShift: 0,
+      eyedropperActive: false,
+      ovalEnabled: true,
+      oval: { x: 50, y: 50, w: 22, h: 32 },
+      toolMode: "none",
+      wandTolerance: 32,
+      brushSize: 24,
+      cutoutDataUrl: "",
+      rawSourceDataUrl: "",
+      // Tournament
+      hairGate: "none",
+      eliminatedSeasons: [],
+      currentRound: 0,
+      whipMode: false,
+      whipSide: "A",
+      matchupIdx: 0,
+      round1Votes: {},
+      winningUndertone: "warm",
+      round2Votes: {},
+      winningHome: "true_autumn",
+      round3Votes: {},
+      lockedSeason: "deep_autumn",
+      ccrsChecks: {},
+      // Passport
+      passportSeason: "deep_autumn",
+      passportCategory: "All",
+      showFaceOnSwatches: true,
+      onlyFavorites: false,
+      favorites: {}
+    };
+
+    const PROFILE_FIELDS = [
+      "wbGains", "tempShift", "expShift", "ovalEnabled", "oval",
+      "hairGate", "eliminatedSeasons", "round1Votes", "winningUndertone",
+      "round2Votes", "winningHome", "round3Votes", "lockedSeason",
+      "passportSeason", "showFaceOnSwatches", "favorites",
+      "cutoutDataUrl", "rawSourceDataUrl"
+    ];
+
+    function openProfilesDB() {
+      return new Promise((resolve) => {
+        if (!window.indexedDB) return resolve(null);
+        try {
+          const req = indexedDB.open(IDB_NAME, 1);
+          req.onupgradeneeded = (e) => {
+            const db = e.target.result;
+            if (!db.objectStoreNames.contains(IDB_STORE)) {
+              db.createObjectStore(IDB_STORE, { keyPath: "id" });
+            }
+          };
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => resolve(null);
+        } catch (err) {
+          resolve(null);
+        }
+      });
+    }
+
+    async function idbLoadAllProfiles() {
+      const db = await openProfilesDB();
+      if (!db) return null;
+      return new Promise((resolve) => {
+        try {
+          const tx = db.transaction(IDB_STORE, "readonly");
+          const req = tx.objectStore(IDB_STORE).getAll();
+          req.onsuccess = () => resolve(req.result || []);
+          req.onerror = () => resolve(null);
+        } catch (e) {
+          resolve(null);
+        }
+      });
+    }
+
+    async function idbPutProfile(prof) {
+      const db = await openProfilesDB();
+      if (!db) return;
+      return new Promise((resolve) => {
+        try {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          tx.objectStore(IDB_STORE).put(JSON.parse(JSON.stringify(prof)));
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => resolve();
+        } catch (e) {
+          resolve();
+        }
+      });
+    }
+
+    async function idbDeleteProfile(id) {
+      const db = await openProfilesDB();
+      if (!db) return;
+      return new Promise((resolve) => {
+        try {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          tx.objectStore(IDB_STORE).delete(id);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => resolve();
+        } catch (e) {
+          resolve();
+        }
+      });
+    }
+
+    function syncStateIntoActiveProfile() {
+      const p = profilesMap[activeProfileId];
+      if (!p) return;
+      PROFILE_FIELDS.forEach((k) => {
+        p[k] = state[k] !== undefined ? JSON.parse(JSON.stringify(state[k])) : p[k];
+      });
+    }
+
+    function applyProfileToState(prof) {
+      PROFILE_FIELDS.forEach((k) => {
+        if (prof[k] !== undefined) {
+          state[k] = JSON.parse(JSON.stringify(prof[k]));
+        }
+      });
+      state.currentRound = 0;
+      state.matchupIdx = 0;
+      state.ccrsChecks = {};
+    }
+
+    function saveState() {
+      syncStateIntoActiveProfile();
+      const activeProf = profilesMap[activeProfileId];
+      if (activeProf) idbPutProfile(activeProf);
+      try {
+        // Store lightweight index + fallback without rawSourceDataUrl so localStorage never overflows
+        const slimProfiles = {};
+        for (const [id, p] of Object.entries(profilesMap)) {
+          const copy = Object.assign({}, p, { rawSourceDataUrl: "" });
+          slimProfiles[id] = copy;
+        }
+        localStorage.setItem(STORAGE_META_KEY, JSON.stringify({
+          activeProfileId,
+          duoPartnerProfileId,
+          profiles: slimProfiles
+        }));
+      } catch (e) {}
+    }
+
+    async function loadSavedStateAsync() {
+      try {
+        const metaRaw = localStorage.getItem(STORAGE_META_KEY);
+        if (metaRaw) {
+          const parsed = JSON.parse(metaRaw);
+          if (parsed.profiles && Object.keys(parsed.profiles).length > 0) {
+            profilesMap = parsed.profiles;
+          }
+          if (parsed.activeProfileId && profilesMap[parsed.activeProfileId]) {
+            activeProfileId = parsed.activeProfileId;
+          }
+          if (parsed.duoPartnerProfileId) {
+            duoPartnerProfileId = parsed.duoPartnerProfileId;
+          }
+        } else {
+          // Migrate v1 single-user storage into first profile if present
+          const legacyRaw = localStorage.getItem(LEGACY_STORAGE_KEY);
+          if (legacyRaw) {
+            const legacy = JSON.parse(legacyRaw);
+            Object.assign(profilesMap.matt, legacy);
+          }
+        }
+      } catch (e) {}
+
+      const idbRows = await idbLoadAllProfiles();
+      if (idbRows && idbRows.length > 0) {
+        idbRows.forEach((row) => {
+          profilesMap[row.id] = Object.assign(createBlankProfile(row.id, row.name || row.id), row);
+        });
+      } else {
+        // Persist initial profiles into IndexedDB
+        for (const p of Object.values(profilesMap)) {
+          await idbPutProfile(p);
+        }
+      }
+
+      if (!profilesMap[activeProfileId]) {
+        activeProfileId = Object.keys(profilesMap)[0];
+      }
+      // Support ?profile=wander (or #wander) deep link so shared URLs open directly on that person's slot
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const reqProf = (params.get("profile") || params.get("p") || window.location.hash.replace("#", "")).trim().toLowerCase();
+        if (reqProf && profilesMap[reqProf]) {
+          activeProfileId = reqProf;
+        }
+      } catch (e) {}
+      applyProfileToState(profilesMap[activeProfileId]);
+    }
+
+    // =========================================================================
+    // 3. PHOTO & CUTOUT STUDIO ENGINE (<CANVAS>)
+    // =========================================================================
+    const studioCanvas = document.getElementById("studioCanvas");
+    const ctx = studioCanvas.getContext("2d", { willReadFrequently: true });
+
+    let sourceImgCanvas = document.createElement("canvas");
+    let sourceCtx = sourceImgCanvas.getContext("2d", { willReadFrequently: true });
+    let alphaMaskCanvas = document.createElement("canvas");
+    let alphaMaskCtx = alphaMaskCanvas.getContext("2d", { willReadFrequently: true });
+    let maskUndoStack = [];
+    let hasLoadedImage = false;
+    let isPainting = false;
+
+    function pushMaskUndo() {
+      if (!hasLoadedImage) return;
+      const snap = alphaMaskCtx.getImageData(0, 0, alphaMaskCanvas.width, alphaMaskCanvas.height);
+      maskUndoStack.push(snap);
+      if (maskUndoStack.length > 10) maskUndoStack.shift();
+    }
+
+    function generateDemoPortrait() {
+      const w = 520, h = 520;
+      sourceImgCanvas.width = w;
+      sourceImgCanvas.height = h;
+      const c = sourceCtx;
+      // Soft indoor background
+      const bgGrad = c.createLinearGradient(0, 0, 0, h);
+      bgGrad.addColorStop(0, "#d8dee6");
+      bgGrad.addColorStop(1, "#bac4d0");
+      c.fillStyle = bgGrad;
+      c.fillRect(0, 0, w, h);
+
+      // White calibration card in top-left corner for testing WB eyedropper
+      c.fillStyle = "#faf6ee";
+      c.fillRect(24, 24, 86, 60);
+      c.strokeStyle = "#9aa5b1";
+      c.strokeRect(24, 24, 86, 60);
+      c.fillStyle = "#52606d";
+      c.font = "12px sans-serif";
+      c.fillText("WB Card", 43, 58);
+
+      // Hair back
+      c.fillStyle = "#3d2e2a";
+      c.beginPath();
+      c.ellipse(260, 240, 128, 155, 0, 0, Math.PI * 2);
+      c.fill();
+
+      // Neck & shoulders (white cape)
+      c.fillStyle = "#e6b89c";
+      c.fillRect(222, 335, 76, 85);
+
+      c.fillStyle = "#f4f6f8";
+      c.beginPath();
+      c.ellipse(260, 465, 185, 85, 0, 0, Math.PI * 2);
+      c.fill();
+
+      // Face base (realistic balanced neutral-cool-warm testable complexion)
+      const faceGrad = c.createRadialGradient(248, 225, 20, 260, 245, 125);
+      faceGrad.addColorStop(0, "#f2cab1");
+      faceGrad.addColorStop(0.7, "#e7b99d");
+      faceGrad.addColorStop(1, "#d5a387");
+      c.fillStyle = faceGrad;
+      c.beginPath();
+      c.ellipse(260, 245, 96, 124, 0, 0, Math.PI * 2);
+      c.fill();
+
+      // Subtle natural cheek flush
+      c.fillStyle = "rgba(208, 118, 124, 0.22)";
+      c.beginPath(); c.ellipse(208, 262, 26, 18, 0.2, 0, Math.PI * 2); c.fill();
+      c.beginPath(); c.ellipse(312, 262, 26, 18, -0.2, 0, Math.PI * 2); c.fill();
+
+      // Subtle under-eye contour
+      c.strokeStyle = "rgba(135, 98, 95, 0.28)";
+      c.lineWidth = 3;
+      c.beginPath(); c.arc(222, 224, 18, 0.15 * Math.PI, 0.85 * Math.PI); c.stroke();
+      c.beginPath(); c.arc(298, 224, 18, 0.15 * Math.PI, 0.85 * Math.PI); c.stroke();
+
+      // Brows
+      c.strokeStyle = "#42322e";
+      c.lineWidth = 6;
+      c.lineCap = "round";
+      c.beginPath(); c.moveTo(198, 198); c.quadraticCurveTo(222, 188, 244, 197); c.stroke();
+      c.beginPath(); c.moveTo(276, 197); c.quadraticCurveTo(298, 188, 322, 198); c.stroke();
+
+      // Eyes (sclera + hazel-green-blue iris)
+      function drawEye(cx, cy) {
+        c.fillStyle = "#f7f9fb";
+        c.beginPath(); c.ellipse(cx, cy, 19, 10, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = "#5c7668";
+        c.beginPath(); c.arc(cx, cy, 8.5, 0, Math.PI * 2); c.fill();
+        c.fillStyle = "#1f2428";
+        c.beginPath(); c.arc(cx, cy, 4, 0, Math.PI * 2); c.fill();
+        c.fillStyle = "#ffffff";
+        c.beginPath(); c.arc(cx - 2.5, cy - 2.5, 1.8, 0, Math.PI * 2); c.fill();
+      }
+      drawEye(222, 218);
+      drawEye(298, 218);
+
+      // Nose
+      c.strokeStyle = "rgba(165, 118, 96, 0.55)";
+      c.lineWidth = 2.5;
+      c.beginPath(); c.moveTo(260, 218); c.lineTo(256, 268); c.quadraticCurveTo(260, 274, 268, 269); c.stroke();
+
+      // Natural bare lips
+      c.fillStyle = "#c87d82";
+      c.beginPath();
+      c.moveTo(232, 304);
+      c.quadraticCurveTo(260, 293, 288, 304);
+      c.quadraticCurveTo(260, 322, 232, 304);
+      c.fill();
+
+      // Top hair bangs framing forehead
+      c.fillStyle = "#3d2e2a";
+      c.beginPath();
+      c.arc(260, 215, 102, Math.PI * 1.08, Math.PI * 1.92);
+      c.quadraticCurveTo(260, 145, 165, 190);
+      c.fill();
+
+      initMaskFromSource();
+      state.oval = { x: 50, y: 50, w: 22, h: 32 };
+      syncOvalSliders();
+      renderStudioCanvas();
+    }
+
+    function initMaskFromSource() {
+      const w = sourceImgCanvas.width;
+      const h = sourceImgCanvas.height;
+      studioCanvas.width = w;
+      studioCanvas.height = h;
+      alphaMaskCanvas.width = w;
+      alphaMaskCanvas.height = h;
+      alphaMaskCtx.fillStyle = "#ffffff";
+      alphaMaskCtx.fillRect(0, 0, w, h);
+      maskUndoStack = [];
+      hasLoadedImage = true;
+    }
+
+    function loadUserImageFile(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          const maxDim = 560;
+          let w = img.width, h = img.height;
+          if (w > maxDim || h > maxDim) {
+            const ratio = Math.min(maxDim / w, maxDim / h);
+            w = Math.round(w * ratio);
+            h = Math.round(h * ratio);
+          }
+          sourceImgCanvas.width = w;
+          sourceImgCanvas.height = h;
+          sourceCtx.clearRect(0, 0, w, h);
+          sourceCtx.drawImage(img, 0, 0, w, h);
+          state.rawSourceDataUrl = sourceImgCanvas.toDataURL("image/jpeg", 0.90);
+          state.wbGains = [1, 1, 1];
+          state.tempShift = 0;
+          state.expShift = 0;
+          document.getElementById("rngTemp").value = "0";
+          document.getElementById("rngExp").value = "0";
+          document.getElementById("lblTemp").textContent = "0";
+          document.getElementById("lblExp").textContent = "0";
+          initMaskFromSource();
+          renderStudioCanvas();
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function renderStudioCanvas() {
+      if (!hasLoadedImage) return;
+      const w = sourceImgCanvas.width;
+      const h = sourceImgCanvas.height;
+      const srcData = sourceCtx.getImageData(0, 0, w, h);
+      const maskData = alphaMaskCtx.getImageData(0, 0, w, h);
+      const outData = ctx.createImageData(w, h);
+
+      const [rG, gG, bG] = state.wbGains;
+      const tShift = state.tempShift * 1.15;
+      const eShift = state.expShift * 1.6;
+
+      const cx = (state.oval.x / 100) * w;
+      const cy = (state.oval.y / 100) * h;
+      const rx = Math.max(10, (state.oval.w / 100) * w);
+      const ry = Math.max(10, (state.oval.h / 100) * h);
+      const useOval = state.ovalEnabled;
+
+      const s = srcData.data;
+      const m = maskData.data;
+      const o = outData.data;
+
+      for (let y = 0; y < h; y++) {
+        const dy = (y - cy) / ry;
+        const dy2 = dy * dy;
+        for (let x = 0; x < w; x++) {
+          const i = (y * w + x) * 4;
+          let alpha = m[i]; // red channel of mask canvas holds alpha 0..255
+
+          if (useOval && alpha > 0) {
+            const dx = (x - cx) / rx;
+            const dist = Math.sqrt(dx * dx + dy2);
+            if (dist > 1.04) {
+              alpha = 0;
+            } else if (dist > 0.94) {
+              const fade = 1 - (dist - 0.94) / 0.10;
+              alpha = Math.round(alpha * Math.max(0, Math.min(1, fade)));
+            }
+          }
+
+          let r = s[i] * rG + tShift + eShift;
+          let g = s[i + 1] * gG + eShift;
+          let b = s[i + 2] * bG - tShift + eShift;
+
+          o[i] = r < 0 ? 0 : r > 255 ? 255 : r;
+          o[i + 1] = g < 0 ? 0 : g > 255 ? 255 : g;
+          o[i + 2] = b < 0 ? 0 : b > 255 ? 255 : b;
+          o[i + 3] = alpha;
+        }
+      }
+
+      ctx.putImageData(outData, 0, 0);
+
+      // Export tightly cropped cutout image for all drape views
+      exportCutoutToState(outData, w, h);
+
+      document.getElementById("wbReadout").textContent =
+        `White Balance: RGB (${rG.toFixed(2)}, ${gG.toFixed(2)}, ${bG.toFixed(2)}) · Temp ${state.tempShift > 0 ? "+" : ""}${state.tempShift}`;
+    }
+
+    function exportCutoutToState(imgData, w, h) {
+      // Find bounding box of non-zero alpha pixels so face sits centered on drapes
+      const d = imgData.data;
+      let minX = w, minY = h, maxX = 0, maxY = 0, found = false;
+      for (let y = 0; y < h; y += 2) {
+        for (let x = 0; x < w; x += 2) {
+          if (d[(y * w + x) * 4 + 3] > 20) {
+            if (x < minX) minX = x;
+            if (x > maxX) maxX = x;
+            if (y < minY) minY = y;
+            if (y > maxY) maxY = y;
+            found = true;
+          }
+        }
+      }
+      if (!found) { minX = 0; minY = 0; maxX = w - 1; maxY = h - 1; }
+      const pad = 6;
+      minX = Math.max(0, minX - pad);
+      minY = Math.max(0, minY - pad);
+      maxX = Math.min(w - 1, maxX + pad);
+      maxY = Math.min(h - 1, maxY + pad);
+      const cw = Math.max(20, maxX - minX + 1);
+      const ch = Math.max(20, maxY - minY + 1);
+
+      const tmp = document.createElement("canvas");
+      tmp.width = cw;
+      tmp.height = ch;
+      tmp.getContext("2d").drawImage(studioCanvas, minX, minY, cw, ch, 0, 0, cw, ch);
+      state.cutoutDataUrl = tmp.toDataURL("image/png");
+      syncAllCutoutImages();
+      saveState();
+    }
+
+    function syncAllCutoutImages() {
+      const imgs = document.querySelectorAll(".cutout-img");
+      imgs.forEach((img) => {
+        if (state.cutoutDataUrl) img.src = state.cutoutDataUrl;
+      });
+      const modalImg = document.getElementById("modalCutoutImg");
+      if (modalImg && state.cutoutDataUrl) modalImg.src = state.cutoutDataUrl;
+    }
+
+    function getCanvasCoords(e) {
+      const rect = studioCanvas.getBoundingClientRect();
+      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+      const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+      const scaleX = studioCanvas.width / rect.width;
+      const scaleY = studioCanvas.height / rect.height;
+      return {
+        x: Math.floor((clientX - rect.left) * scaleX),
+        y: Math.floor((clientY - rect.top) * scaleY)
+      };
+    }
+
+    function applyWhiteBalanceAt(x, y) {
+      const w = sourceImgCanvas.width, h = sourceImgCanvas.height;
+      if (x < 0 || y < 0 || x >= w || y >= h) return;
+      // Average 5x5 patch
+      let rSum = 0, gSum = 0, bSum = 0, count = 0;
+      const patch = sourceCtx.getImageData(Math.max(0, x - 2), Math.max(0, y - 2), 5, 5).data;
+      for (let i = 0; i < patch.length; i += 4) {
+        rSum += patch[i]; gSum += patch[i + 1]; bSum += patch[i + 2]; count++;
+      }
+      const r = Math.max(15, rSum / count);
+      const g = Math.max(15, gSum / count);
+      const b = Math.max(15, bSum / count);
+      const lum = (r + g + b) / 3;
+      const clamp = (v) => Math.max(0.68, Math.min(1.48, v));
+      state.wbGains = [clamp(lum / r), clamp(lum / g), clamp(lum / b)];
+      state.eyedropperActive = false;
+      const btn = document.getElementById("btnEyedropperWB");
+      btn.textContent = "✅ White Reference Calibrated (Click to Re-Pick)";
+      renderStudioCanvas();
+    }
+
+    function magicWandEraseAt(startX, startY) {
+      const w = sourceImgCanvas.width, h = sourceImgCanvas.height;
+      if (startX < 0 || startY < 0 || startX >= w || startY >= h) return;
+      pushMaskUndo();
+      const src = sourceCtx.getImageData(0, 0, w, h).data;
+      const maskImg = alphaMaskCtx.getImageData(0, 0, w, h);
+      const m = maskImg.data;
+      const idx0 = (startY * w + startX) * 4;
+      const r0 = src[idx0], g0 = src[idx0 + 1], b0 = src[idx0 + 2];
+      const tolSq = state.wandTolerance * state.wandTolerance * 3;
+
+      const visited = new Uint8Array(w * h);
+      const stack = [startY * w + startX];
+      visited[startY * w + startX] = 1;
+
+      while (stack.length > 0) {
+        const p = stack.pop();
+        const pi = p * 4;
+        const dr = src[pi] - r0, dg = src[pi + 1] - g0, db = src[pi + 2] - b0;
+        if (dr * dr + dg * dg + db * db <= tolSq) {
+          m[pi] = 0; m[pi + 1] = 0; m[pi + 2] = 0; m[pi + 3] = 255;
+          const px = p % w, py = (p - px) / w;
+          if (px > 0 && !visited[p - 1]) { visited[p - 1] = 1; stack.push(p - 1); }
+          if (px < w - 1 && !visited[p + 1]) { visited[p + 1] = 1; stack.push(p + 1); }
+          if (py > 0 && !visited[p - w]) { visited[p - w] = 1; stack.push(p - w); }
+          if (py < h - 1 && !visited[p + w]) { visited[p + w] = 1; stack.push(p + w); }
+        }
+      }
+      alphaMaskCtx.putImageData(maskImg, 0, 0);
+      renderStudioCanvas();
+    }
+
+    function paintMaskAt(x, y, erase) {
+      alphaMaskCtx.save();
+      alphaMaskCtx.fillStyle = erase ? "#000000" : "#ffffff";
+      alphaMaskCtx.beginPath();
+      alphaMaskCtx.arc(x, y, state.brushSize, 0, Math.PI * 2);
+      alphaMaskCtx.fill();
+      alphaMaskCtx.restore();
+      renderStudioCanvas();
+    }
+
+    studioCanvas.addEventListener("pointerdown", (e) => {
+      if (!hasLoadedImage) return;
+      const { x, y } = getCanvasCoords(e);
+      if (state.eyedropperActive) {
+        applyWhiteBalanceAt(x, y);
+        return;
+      }
+      if (state.toolMode === "wand") {
+        magicWandEraseAt(x, y);
+        return;
+      }
+      if (state.toolMode === "erase" || state.toolMode === "restore") {
+        pushMaskUndo();
+        isPainting = true;
+        paintMaskAt(x, y, state.toolMode === "erase");
+      }
+    });
+
+    studioCanvas.addEventListener("pointermove", (e) => {
+      if (!isPainting) return;
+      const { x, y } = getCanvasCoords(e);
+      paintMaskAt(x, y, state.toolMode === "erase");
+    });
+
+    window.addEventListener("pointerup", () => { isPainting = false; });
+
+    function syncOvalSliders() {
+      document.getElementById("chkOvalMask").checked = state.ovalEnabled;
+      document.getElementById("rngOvalX").value = state.oval.x;
+      document.getElementById("rngOvalY").value = state.oval.y;
+      document.getElementById("rngOvalW").value = state.oval.w;
+      document.getElementById("rngOvalH").value = state.oval.h;
+      document.getElementById("lblOvalX").textContent = state.oval.x + "%";
+      document.getElementById("lblOvalY").textContent = state.oval.y + "%";
+      document.getElementById("lblOvalW").textContent = state.oval.w + "%";
+      document.getElementById("lblOvalH").textContent = state.oval.h + "%";
+    }
+
+    // =========================================================================
+    // 4. 4-ROUND TOURNAMENT ENGINE (LIFT + HOME SEASON + FLOW BRIDGES)
+    // =========================================================================
+    const ROUND1_MATCHUPS = [
+      {
+        title: "1. Multi-Stripe Undertone Flag",
+        a: { label: "Warm Indicator Flag (Pheomelanin)", tag: "warm", stripes: ["#E86100", "#F6B21B", "#C69C6D", "#78BE20", "#FBF3DC"] },
+        b: { label: "Cool Indicator Flag (Eumelanin)", tag: "cool", stripes: ["#C2185B", "#2458A6", "#6D2A6A", "#5D6670", "#F5F7FA"] }
+      },
+      {
+        title: "2. Orange vs. Blue-Pink",
+        a: { label: "True Warm Orange (#E86100)", tag: "warm", hex: "#E86100" },
+        b: { label: "Cool Blue-Magenta (#C2185B)", tag: "cool", hex: "#C2185B" }
+      },
+      {
+        title: "3. Camel Brown vs. Cool Gray",
+        a: { label: "Golden Camel (#C29158)", tag: "warm", hex: "#C29158" },
+        b: { label: "Cool Charcoal Gray (#586069)", tag: "cool", hex: "#586069" }
+      },
+      {
+        title: "4. Heavy Cream vs. Optic White",
+        a: { label: "Warm Butter Cream (#F4E3BD)", tag: "warm", hex: "#F4E3BD" },
+        b: { label: "Crisp Optic White (#F8FAFF)", tag: "cool", hex: "#F8FAFF" }
+      },
+      {
+        title: "5. Yellow Gold vs. Silver Drape",
+        a: { label: "Warm Yellow Gold Metallic", tag: "warm", cssClass: "metallic-gold-14k" },
+        b: { label: "Cool Bright Silver Metallic", tag: "cool", cssClass: "metallic-silver" }
+      }
+    ];
+
+    function computeEliminatedFromGate(gate) {
+      if (gate === "blonde") {
+        return ["true_autumn","warm_autumn","soft_autumn","deep_autumn","true_winter","cool_winter","bright_winter","deep_winter"];
+      }
+      if (gate === "deep") {
+        return ["light_spring","light_summer"];
+      }
+      if (gate === "medium") {
+        return ["light_spring"];
+      }
+      if (gate === "redhead") {
+        return ["true_summer","cool_summer","true_winter","cool_winter"];
+      }
+      return [];
+    }
+
+    function getRound2Matchups() {
+      if (state.winningUndertone === "warm") {
+        return [
+          {
+            title: "1. Spring Garden vs. Autumn Forest Flag",
+            a: { label: "True Spring Flag (Reflective / Light-Bright)", tag: "true_spring", stripes: ["#FF6F61", "#FCE043", "#78BE20", "#38C6BD", "#FBF3DC"] },
+            b: { label: "True Autumn Flag (Opaque / Rich-Earthy)", tag: "true_autumn", stripes: ["#C83822", "#C9961A", "#5F7332", "#17686D", "#3B2314"] }
+          },
+          {
+            title: "2. Clear Coral vs. Terracotta Rust",
+            a: { label: "Clear Coral (#FF6F61 — True Spring)", tag: "true_spring", hex: "#FF6F61" },
+            b: { label: "Terracotta Rust (#C45A38 — True Autumn)", tag: "true_autumn", hex: "#C45A38" }
+          },
+          {
+            title: "3. Sprout Green vs. Forest Olive",
+            a: { label: "Sprout Green (#78BE20 — True Spring)", tag: "true_spring", hex: "#78BE20" },
+            b: { label: "Forest Olive (#435929 — True Autumn)", tag: "true_autumn", hex: "#435929" }
+          },
+          {
+            title: "4. Light Camel vs. Dark Chocolate",
+            a: { label: "Light Honey Camel (#D4AF7A — True Spring)", tag: "true_spring", hex: "#D4AF7A" },
+            b: { label: "Dark Chocolate (#3B2314 — True Autumn)", tag: "true_autumn", hex: "#3B2314" }
+          }
+        ];
+      }
+      return [
+        {
+          title: "1. Jewel Box Winter vs. Smoky Sunset Summer",
+          a: { label: "True Winter Flag (High Contrast / Pure Black Mix)", tag: "true_winter", stripes: ["#111215", "#FAFBFD", "#B80F2E", "#0047AB", "#007A53"] },
+          b: { label: "True Summer Flag (Soft / Gray-Diffused)", tag: "true_summer", stripes: ["#2D3E52", "#F4F2F5", "#C77D92", "#6484AA", "#6F496D"] }
+        },
+        {
+          title: "2. Jet Black vs. Smoky Rose-Taupe",
+          a: { label: "Pure Jet Black (#111215 — True Winter)", tag: "true_winter", hex: "#111215" },
+          b: { label: "Smoky Slate Navy (#2D3E52 — True Summer)", tag: "true_summer", hex: "#2D3E52" }
+        },
+        {
+          title: "3. Shocking Magenta vs. Dusty Rose",
+          a: { label: "Shocking Magenta (#D6186E — True Winter)", tag: "true_winter", hex: "#D6186E" },
+          b: { label: "Dusty Rose (#C77D92 — True Summer)", tag: "true_summer", hex: "#C77D92" }
+        },
+        {
+          title: "4. Royal Cobalt vs. Slate Cornflower",
+          a: { label: "Royal Cobalt (#0047AB — True Winter)", tag: "true_winter", hex: "#0047AB" },
+          b: { label: "Slate Cornflower (#6484AA — True Summer)", tag: "true_summer", hex: "#6484AA" }
+        }
+      ];
+    }
+
+    function getSeasonFlagStripes(seasonId) {
+      const s = SEASONS[seasonId];
+      const sw = s.swatches;
+      return [sw[5].hex, sw[15].hex, sw[25].hex, sw[30].hex, sw[35].hex];
+    }
+
+    function getRound3Matchups() {
+      const homeId = state.winningHome || "true_autumn";
+      const home = SEASONS[homeId];
+      return home.flows.map((flowId, idx) => {
+        const flow = SEASONS[flowId];
+        const gated = state.eliminatedSeasons.includes(flowId);
+        return {
+          title: `${idx + 1}. ${home.name} vs. ${flow.name}${gated ? " (Gated by Hair Stop-Sign)" : ""}`,
+          a: { label: `${home.name} (100% Pure Home Season)`, tag: homeId, stripes: getSeasonFlagStripes(homeId) },
+          b: { label: `${flow.name} (${flow.undertone.split("(")[0].trim()} Flow)`, tag: flowId, stripes: getSeasonFlagStripes(flowId) }
+        };
+      });
+    }
+
+    function getCurrentMatchups() {
+      if (state.currentRound === 1) return ROUND1_MATCHUPS;
+      if (state.currentRound === 2) return getRound2Matchups();
+      if (state.currentRound === 3) return getRound3Matchups();
+      return [];
+    }
+
+    function applyDrapeStyle(el, spec) {
+      el.className = "relative w-full max-w-[380px] h-[300px] sm:h-[330px] rounded-xl shadow-inner overflow-hidden flex items-center justify-center border border-black/15";
+      el.style.background = "";
+      if (spec.cssClass) {
+        el.classList.add(spec.cssClass);
+      } else if (spec.stripes) {
+        const pct = 100 / spec.stripes.length;
+        const stops = spec.stripes.map((c, i) => `${c} ${i * pct}%, ${c} ${(i + 1) * pct}%`).join(", ");
+        el.style.background = `linear-gradient(180deg, ${stops})`;
+      } else {
+        el.style.background = spec.hex || "#808080";
+      }
+    }
+
+    function renderTournamentRound() {
+      document.querySelectorAll(".round-btn").forEach((b) => {
+        const r = Number(b.dataset.round);
+        if (r === state.currentRound) {
+          b.className = "round-btn text-xs font-semibold px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]";
+        } else {
+          b.className = "round-btn text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)]";
+        }
+      });
+
+      const r0 = document.getElementById("round-panel-0");
+      const arena = document.getElementById("drapingArena");
+
+      if (state.currentRound === 0) {
+        r0.classList.remove("hidden");
+        arena.classList.add("hidden");
+        renderGateSummary();
+        return;
+      }
+
+      r0.classList.add("hidden");
+      arena.classList.remove("hidden");
+
+      const matchups = getCurrentMatchups();
+      if (state.matchupIdx >= matchups.length) state.matchupIdx = 0;
+      const m = matchups[state.matchupIdx];
+
+      // Titles
+      const titleEl = document.getElementById("arenaTitle");
+      const subEl = document.getElementById("arenaSubtitle");
+      if (state.currentRound === 1) {
+        titleEl.textContent = "Round 1 · The LIFT Method™ Binary Undertone Test (Cool vs. Warm)";
+        subEl.textContent = "Watch for gray/ashy draining on Cool vs. jaundiced yellow 'sitting on top of skin' on Warm.";
+      } else if (state.currentRound === 2) {
+        titleEl.textContent = `Round 2 · Home Season Assignment (${state.winningUndertone === "warm" ? "True Spring vs. True Autumn" : "True Winter vs. True Summer"})`;
+        subEl.textContent = state.winningUndertone === "warm"
+          ? "Test Skin Reflectivity (Spring bounce) vs. Skin Opacity (Autumn rich absorption)."
+          : "Test High-Contrast Pure Black Clarity (Winter) vs. Soft Gray-Diffused Serenity (Summer).";
+      } else {
+        titleEl.textContent = `Round 3 · Flow Bridge Test (Does ${SEASONS[state.winningHome].name} Stay True or Flow?)`;
+        subEl.textContent = "10% Gray/Flatness Lock-In Rule: If a neutral flow turns your face even slightly gray or flat, stay in your True Home Season!";
+      }
+
+      // Matchup pills
+      const votesObj = state.currentRound === 1 ? state.round1Votes : state.currentRound === 2 ? state.round2Votes : state.round3Votes;
+      const pillsEl = document.getElementById("matchupPills");
+      pillsEl.innerHTML = "";
+      matchups.forEach((item, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const voted = votesObj[idx];
+        const active = idx === state.matchupIdx;
+        btn.className = active
+          ? "text-xs font-semibold px-2.5 py-1 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]"
+          : "text-xs px-2.5 py-1 rounded-lg border border-[var(--border)] text-[var(--foreground)]";
+        btn.textContent = item.title + (voted ? " ✓" : "");
+        btn.onclick = () => { state.matchupIdx = idx; renderTournamentRound(); };
+        pillsEl.appendChild(btn);
+      });
+
+      // Stage Mode
+      const sbs = document.getElementById("sideBySideStage");
+      const whip = document.getElementById("whipStage");
+      document.getElementById("btnToggleWhip").textContent = state.whipMode
+        ? "Mode: Rapid Whip Flip (Switch to Side-by-Side)"
+        : "Mode: Side-by-Side (Switch to Rapid Whip Flip)";
+
+      if (state.whipMode) {
+        sbs.classList.add("hidden");
+        whip.classList.remove("hidden");
+        const curSpec = state.whipSide === "A" ? m.a : m.b;
+        document.getElementById("whipCurrentLabel").textContent = `Showing ${state.whipSide}: ${curSpec.label}`;
+        applyDrapeStyle(document.getElementById("drapeBackdropWhip"), curSpec);
+      } else {
+        sbs.classList.remove("hidden");
+        whip.classList.add("hidden");
+        document.getElementById("labelOptionA").textContent = m.a.label;
+        document.getElementById("labelOptionB").textContent = m.b.label;
+        applyDrapeStyle(document.getElementById("drapeBackdropA"), m.a);
+        applyDrapeStyle(document.getElementById("drapeBackdropB"), m.b);
+
+        const curVote = votesObj[state.matchupIdx];
+        document.getElementById("cardOptionA").className = curVote === m.a.tag
+          ? "rounded-xl overflow-hidden border-2 border-[var(--primary)] flex flex-col"
+          : "rounded-xl overflow-hidden border-2 border-[var(--border)] flex flex-col";
+        document.getElementById("cardOptionB").className = curVote === m.b.tag
+          ? "rounded-xl overflow-hidden border-2 border-[var(--primary)] flex flex-col"
+          : "rounded-xl overflow-hidden border-2 border-[var(--border)] flex flex-col";
+      }
+
+      syncAllCutoutImages();
+      updateRoundScoreAndVerdict();
+    }
+
+    function recordMatchupVote(tag) {
+      const matchups = getCurrentMatchups();
+      if (state.currentRound === 1) {
+        state.round1Votes[state.matchupIdx] = tag;
+      } else if (state.currentRound === 2) {
+        state.round2Votes[state.matchupIdx] = tag;
+      } else if (state.currentRound === 3) {
+        state.round3Votes[state.matchupIdx] = tag;
+      }
+      if (state.matchupIdx < matchups.length - 1) {
+        state.matchupIdx++;
+      }
+      renderTournamentRound();
+    }
+
+    function updateRoundScoreAndVerdict() {
+      const pill = document.getElementById("arenaScorePill");
+      const box = document.getElementById("roundVerdictBox");
+      const nextBtn = document.getElementById("btnNextRoundAction");
+
+      if (state.currentRound === 1) {
+        let warm = 0, cool = 0;
+        Object.values(state.round1Votes).forEach((v) => { if (v === "warm") warm++; if (v === "cool") cool++; });
+        if (state.hairGate === "redhead" && warm === 0 && cool === 0) warm = 1;
+        pill.textContent = `Warm ${warm} — ${cool} Cool`;
+        state.winningUndertone = warm >= cool ? "warm" : "cool";
+        // Respect blonde gate in round 2 default
+        state.winningHome = state.winningUndertone === "warm"
+          ? (state.hairGate === "blonde" ? "true_spring" : "true_autumn")
+          : (state.hairGate === "blonde" ? "true_summer" : "true_summer");
+        box.innerHTML = `Leading Undertone: <strong>${state.winningUndertone.toUpperCase()}</strong> (${warm}–${cool}). ${Math.abs(warm - cool) <= 1 && (warm + cool >= 3) ? "Close split indicates strong Neutral Flow potential in Round 3!" : ""}`;
+        nextBtn.textContent = "Lock Undertone & Go to Round 2 →";
+      } else if (state.currentRound === 2) {
+        const counts = {};
+        Object.values(state.round2Votes).forEach((v) => { counts[v] = (counts[v] || 0) + 1; });
+        const entries = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+        if (entries.length > 0) {
+          let candidate = entries[0][0];
+          if (state.eliminatedSeasons.includes(candidate)) {
+            // Pick non-eliminated sibling
+            candidate = state.winningUndertone === "warm" ? "true_spring" : "true_summer";
+          }
+          state.winningHome = candidate;
+        } else {
+          state.winningHome = state.winningUndertone === "warm" ? "true_spring" : "true_summer";
+        }
+        const summary = Object.entries(counts).map(([k, v]) => `${SEASONS[k].name}: ${v}`).join(" · ") || "No votes cast yet";
+        pill.textContent = summary;
+        box.innerHTML = `Leading Home Season: <strong>${SEASONS[state.winningHome].name}</strong>. Next we test its 3 neighboring Flow Bridges.`;
+        nextBtn.textContent = "Lock Home Season & Test Flows →";
+      } else if (state.currentRound === 3) {
+        const homeId = state.winningHome;
+        const flowWins = [];
+        Object.values(state.round3Votes).forEach((v) => {
+          if (v !== homeId && !state.eliminatedSeasons.includes(v)) flowWins.push(v);
+        });
+        const winner = flowWins.length > 0 ? flowWins[flowWins.length - 1] : homeId;
+        pill.textContent = `Winner: ${SEASONS[winner].name}`;
+        box.innerHTML = flowWins.length > 0
+          ? `Flow bridge <strong>${SEASONS[winner].name}</strong> outperformed pure ${SEASONS[homeId].name}!`
+          : `Pure Home Season <strong>${SEASONS[homeId].name}</strong> held firm against the flows!`;
+        nextBtn.textContent = `🔔 Ring Bell: Lock ${SEASONS[winner].name} & View Blueprint →`;
+        nextBtn.dataset.winner = winner;
+      }
+    }
+
+    function renderGateSummary() {
+      state.eliminatedSeasons = computeEliminatedFromGate(state.hairGate);
+      document.querySelectorAll(".gate-card").forEach((c) => {
+        const active = c.dataset.gate === state.hairGate;
+        c.className = active
+          ? "gate-card text-left p-3 rounded-xl border-2 border-[var(--primary)] bg-[var(--secondary)] space-y-1"
+          : "gate-card text-left p-3 rounded-xl border border-[var(--border)] space-y-1";
+      });
+      const elNames = state.eliminatedSeasons.map((id) => SEASONS[id].name);
+      document.getElementById("gateSummaryText").textContent = elNames.length === 0
+        ? "Currently Active: All 16 palettes eligible (0 eliminated)."
+        : `Eliminated (${elNames.length}): ${elNames.join(", ")}`;
+      saveState();
+    }
+
+    function renderCCRSChecklist() {
+      const grid = document.getElementById("ccrsGrid");
+      grid.innerHTML = "";
+      CCRS_SIGNALS.forEach((sig) => {
+        const val = state.ccrsChecks[sig.id] || "";
+        const row = document.createElement("div");
+        row.className = "p-2 rounded-lg border border-[var(--border)] flex items-center justify-between gap-2";
+        row.innerHTML = `
+          <div class="min-w-0">
+            <div class="font-semibold truncate">${sig.title}</div>
+            <div class="text-[var(--muted-foreground)] truncate">${sig.desc}</div>
+          </div>
+          <div class="flex items-center gap-1 shrink-0">
+            <button type="button" data-sig="${sig.id}" data-side="A" class="ccrs-btn px-2 py-0.5 rounded border ${val === "A" ? "bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)] font-bold" : "border-[var(--border)]"}">A</button>
+            <button type="button" data-sig="${sig.id}" data-side="B" class="ccrs-btn px-2 py-0.5 rounded border ${val === "B" ? "bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)] font-bold" : "border-[var(--border)]"}">B</button>
+          </div>
+        `;
+        grid.appendChild(row);
+      });
+      grid.querySelectorAll(".ccrs-btn").forEach((b) => {
+        b.onclick = () => {
+          const id = b.dataset.sig, side = b.dataset.side;
+          state.ccrsChecks[id] = state.ccrsChecks[id] === side ? "" : side;
+          renderCCRSChecklist();
+        };
+      });
+    }
+
+    // =========================================================================
+    // 5. 16-SEASON PALETTE PASSPORT & FITTING ROOM MODAL
+    // =========================================================================
+    let currentModalSwatch = null;
+
+    function updateHeaderBadge() {
+      const badge = document.getElementById("activeSeasonBadge");
+      const prof = profilesMap[activeProfileId];
+      const prefix = prof ? `${prof.name} · ` : "";
+      if (state.lockedSeason && SEASONS[state.lockedSeason]) {
+        badge.textContent = `🔔 ${prefix}${SEASONS[state.lockedSeason].name}`;
+        badge.className = "text-xs font-bold px-2.5 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)]";
+      }
+    }
+
+    function renderProfileSelector() {
+      const sel = document.getElementById("selActiveProfile");
+      if (!sel) return;
+      sel.innerHTML = Object.values(profilesMap).map((p) => {
+        const sName = SEASONS[p.lockedSeason] ? SEASONS[p.lockedSeason].name : "Unassigned";
+        return `<option value="${p.id}" ${p.id === activeProfileId ? "selected" : ""}>${p.name} (${sName})</option>`;
+      }).join("");
+      const delBtn = document.getElementById("btnDeleteProfile");
+      if (delBtn) delBtn.disabled = Object.keys(profilesMap).length <= 1;
+    }
+
+    function restoreCanvasForCurrentProfile() {
+      document.getElementById("rngTemp").value = String(state.tempShift || 0);
+      document.getElementById("rngExp").value = String(state.expShift || 0);
+      document.getElementById("lblTemp").textContent = String(state.tempShift || 0);
+      document.getElementById("lblExp").textContent = String(state.expShift || 0);
+      syncOvalSliders();
+
+      if (state.rawSourceDataUrl) {
+        const img = new Image();
+        img.onload = () => {
+          sourceImgCanvas.width = img.width;
+          sourceImgCanvas.height = img.height;
+          sourceCtx.clearRect(0, 0, img.width, img.height);
+          sourceCtx.drawImage(img, 0, 0);
+          initMaskFromSource();
+          renderStudioCanvas();
+        };
+        img.src = state.rawSourceDataUrl;
+      } else if (state.cutoutDataUrl) {
+        const img = new Image();
+        img.onload = () => {
+          sourceImgCanvas.width = Math.max(320, img.width);
+          sourceImgCanvas.height = Math.max(320, img.height);
+          sourceCtx.clearRect(0, 0, sourceImgCanvas.width, sourceImgCanvas.height);
+          sourceCtx.drawImage(img, 0, 0);
+          state.ovalEnabled = false;
+          syncOvalSliders();
+          initMaskFromSource();
+          const d = sourceCtx.getImageData(0, 0, sourceImgCanvas.width, sourceImgCanvas.height);
+          const m = alphaMaskCtx.createImageData(sourceImgCanvas.width, sourceImgCanvas.height);
+          for (let i = 0; i < d.data.length; i += 4) {
+            const a = d.data[i + 3];
+            m.data[i] = a; m.data[i + 1] = a; m.data[i + 2] = a; m.data[i + 3] = 255;
+          }
+          alphaMaskCtx.putImageData(m, 0, 0);
+          renderStudioCanvas();
+        };
+        img.src = state.cutoutDataUrl;
+      } else {
+        generateDemoPortrait();
+      }
+    }
+
+    function switchActiveProfile(newId) {
+      if (!profilesMap[newId]) return;
+      saveState();
+      activeProfileId = newId;
+      applyProfileToState(profilesMap[activeProfileId]);
+      renderProfileSelector();
+      updateHeaderBadge();
+      restoreCanvasForCurrentProfile();
+      if (state.activeTab === "tournament") renderTournamentRound();
+      if (state.activeTab === "passport") renderPassport();
+      if (state.activeTab === "report") renderBlueprintReport();
+      saveState();
+    }
+
+    function renderPassport() {
+      const s = SEASONS[state.passportSeason] || SEASONS.cool_summer;
+      document.getElementById("selPassportSeason").value = s.id;
+
+      // Summary bar
+      const sumEl = document.getElementById("passportSeasonSummary");
+      sumEl.innerHTML = `
+        <div class="p-2.5 rounded-lg border border-[var(--border)]">
+          <div class="text-[var(--muted-foreground)]">Undertone</div>
+          <div class="font-bold mt-0.5">${s.undertone}</div>
+        </div>
+        <div class="p-2.5 rounded-lg border border-[var(--border)]">
+          <div class="text-[var(--muted-foreground)]">Value &amp; Chroma</div>
+          <div class="font-bold mt-0.5">${s.value} · ${s.chroma}</div>
+        </div>
+        <div class="p-2.5 rounded-lg border border-[var(--border)]">
+          <div class="text-[var(--muted-foreground)]">Better Than Black</div>
+          <div class="font-bold mt-0.5">${s.betterThanBlack}</div>
+        </div>
+        <div class="p-2.5 rounded-lg border border-[var(--border)]">
+          <div class="text-[var(--muted-foreground)]">Cheater / No-Go</div>
+          <div class="font-bold mt-0.5">Cheat: ${SEASONS[s.cheater].name} · Avoid: ${SEASONS[s.noGo].name}</div>
+        </div>
+      `;
+
+      // Category buttons
+      const catBar = document.getElementById("categoryFilterBar");
+      catBar.innerHTML = "";
+      CATEGORIES.forEach((cat) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        const active = state.passportCategory === cat;
+        b.className = active
+          ? "text-xs font-semibold px-3 py-1 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]"
+          : "text-xs px-3 py-1 rounded-lg border border-[var(--border)] text-[var(--foreground)]";
+        b.textContent = cat;
+        b.onclick = () => { state.passportCategory = cat; renderPassport(); };
+        catBar.appendChild(b);
+      });
+
+      // Swatches
+      let list = s.swatches.filter((sw) => state.passportCategory === "All" || sw.category === state.passportCategory);
+      if (state.onlyFavorites) {
+        list = list.filter((sw) => state.favorites[`${s.id}:${sw.hex}`]);
+      }
+      document.getElementById("swatchCountLabel").textContent = `${list.length} shades shown`;
+
+      const grid = document.getElementById("swatchGrid");
+      grid.innerHTML = "";
+      list.forEach((sw) => {
+        const favKey = `${s.id}:${sw.hex}`;
+        const isFav = !!state.favorites[favKey];
+        const card = document.createElement("div");
+        card.className = "rounded-xl overflow-hidden border border-black/20 bg-white/95 text-slate-900 flex flex-col cursor-pointer hover:scale-[1.02] transition-transform shadow-sm";
+        card.innerHTML = `
+          <div class="relative h-28 sm:h-32 w-full flex items-center justify-center overflow-hidden" style="background:${sw.hex}">
+            ${state.showFaceOnSwatches && state.cutoutDataUrl ? `<img src="${state.cutoutDataUrl}" class="max-h-20 max-w-[78%] object-contain pointer-events-none drop-shadow-sm" alt="" />` : ""}
+            <button type="button" class="fav-toggle absolute top-1.5 right-1.5 text-xs px-1.5 py-0.5 rounded bg-black/40 text-white">${isFav ? "♥" : "♡"}</button>
+          </div>
+          <div class="p-2 text-xs leading-tight bg-white">
+            <div class="font-bold truncate text-slate-900">${sw.name}</div>
+            <div class="font-mono text-slate-500 mt-0.5">${sw.hex}</div>
+          </div>
+        `;
+        card.querySelector(".fav-toggle").onclick = (ev) => {
+          ev.stopPropagation();
+          if (state.favorites[favKey]) delete state.favorites[favKey];
+          else state.favorites[favKey] = true;
+          saveState();
+          renderPassport();
+        };
+        card.onclick = () => openFittingRoomModal(s, sw);
+        grid.appendChild(card);
+      });
+
+      // Outfit Color Stories (8 signature 5-color combinations)
+      const sw = s.swatches;
+      const stories = [
+        { title: "Executive Presence", note: "High-trust boardroom & interview anchor", idxs: [0, 5, 8, 30, 15] },
+        { title: "2 Neutrals + 1 Pop", note: "Signature Countess daily restraint formula", idxs: [1, 10, 6, 16, 11] },
+        { title: "Quiet Luxury Tonal", note: "Effortless column of seasonal neutrals", idxs: [0, 11, 12, 5, 7] },
+        { title: "Eye-Enhancing Focus", note: "Pulls iris chroma forward on camera", idxs: [2, 8, 31, 26, 32] },
+        { title: "Weekend Elevated", note: "Relaxed daytime harmony", idxs: [1, 13, 25, 21, 6] },
+        { title: "Statement Evening", note: "Better-Than-Black + jewel/berry drama", idxs: [5, 35, 36, 0, 17] },
+        { title: "Warm-Weather Fresh", note: "Dress for YOUR season in summer heat", idxs: [0, 3, 30, 20, 16] },
+        { title: "Autumn/Winter Layering", note: "Rich cold-weather coat, knit & scarf trio", idxs: [5, 6, 10, 37, 27] }
+      ];
+      const storiesEl = document.getElementById("colorStoriesGrid");
+      storiesEl.innerHTML = "";
+      stories.forEach((st) => {
+        const picks = st.idxs.map((i) => sw[i % sw.length]);
+        const box = document.createElement("div");
+        box.className = "p-3 rounded-xl border border-[var(--border)] space-y-2";
+        const stripHtml = picks.map((p) =>
+          `<div class="h-10 flex-1 first:rounded-l-lg last:rounded-r-lg cursor-pointer" title="${p.name} (${p.hex})" style="background:${p.hex}" data-hex="${p.hex}"></div>`
+        ).join("");
+        box.innerHTML = `
+          <div>
+            <div class="text-xs font-bold">${st.title}</div>
+            <div class="text-xs text-[var(--muted-foreground)]">${st.note}</div>
+          </div>
+          <div class="flex border border-black/15 rounded-lg overflow-hidden">${stripHtml}</div>
+          <div class="text-xs text-[var(--muted-foreground)] truncate">${picks.map((p) => p.name).join(" · ")}</div>
+        `;
+        storiesEl.appendChild(box);
+      });
+    }
+
+    function openFittingRoomModal(season, sw) {
+      currentModalSwatch = { season, sw };
+      const modal = document.getElementById("fittingRoomModal");
+      modal.style.backgroundColor = sw.hex;
+      document.getElementById("modalSwatchName").textContent = `${sw.name} (${season.name})`;
+      document.getElementById("modalSwatchMeta").textContent = `${sw.hex} · ${sw.category}`;
+      document.getElementById("modalSearchTerms").textContent = `Online shopping keywords: "${sw.keywords}", "${sw.name.toLowerCase()}"`;
+      const favKey = `${season.id}:${sw.hex}`;
+      document.getElementById("btnModalFav").textContent = state.favorites[favKey] ? "♥ Favorited" : "♡ Favorite";
+      const img = document.getElementById("modalCutoutImg");
+      img.src = state.cutoutDataUrl || "";
+      img.style.display = state.cutoutDataUrl ? "block" : "none";
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    // =========================================================================
+    // 6. PERSONAL CONSULTATION BLUEPRINT & SALON GUIDE (TAB 4)
+    // =========================================================================
+    function hexToRgb(hex) {
+      const n = parseInt(hex.slice(1), 16);
+      return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+    }
+
+    function computeSharedBridgeSwatches(seasonA, seasonB) {
+      const pairs = [];
+      const usedB = new Set();
+      for (const swA of seasonA.swatches) {
+        const [r1, g1, b1] = hexToRgb(swA.hex);
+        let best = null, bestDist = 9999;
+        for (const swB of seasonB.swatches) {
+          if (usedB.has(swB.hex)) continue;
+          const [r2, g2, b2] = hexToRgb(swB.hex);
+          // Weighted redmean perceptual RGB distance
+          const rmean = (r1 + r2) / 2;
+          const dr = r1 - r2, dg = g1 - g2, db = b1 - b2;
+          const dist = Math.sqrt((2 + rmean / 256) * dr * dr + 4 * dg * dg + (2 + (255 - rmean) / 256) * db * db);
+          if (dist < bestDist) {
+            bestDist = dist;
+            best = swB;
+          }
+        }
+        if (best && bestDist <= 78) {
+          usedB.add(best.hex);
+          pairs.push({ a: swA, b: best, dist: bestDist });
+        }
+      }
+      return pairs.sort((x, y) => x.dist - y.dist).slice(0, 6);
+    }
+
+    function renderBlueprintReport() {
+      const activeProf = profilesMap[activeProfileId] || { name: "Current Profile" };
+      const s = SEASONS[state.lockedSeason] || SEASONS.cool_summer;
+      const cheater = SEASONS[s.cheater];
+      const noGo = SEASONS[s.noGo];
+      const container = document.getElementById("reportContainer");
+
+      // Resolve Duo Partner Profile
+      const otherIds = Object.keys(profilesMap).filter((id) => id !== activeProfileId);
+      if (!profilesMap[duoPartnerProfileId] || duoPartnerProfileId === activeProfileId) {
+        duoPartnerProfileId = otherIds[0] || activeProfileId;
+      }
+      const partnerProf = profilesMap[duoPartnerProfileId] || activeProf;
+      const partnerSeason = SEASONS[partnerProf.lockedSeason || "deep_winter"] || SEASONS.deep_winter;
+      const sharedBridges = computeSharedBridgeSwatches(s, partnerSeason);
+
+      const heroStripes = getSeasonFlagStripes(s.id);
+      const noGoStripes = getSeasonFlagStripes(noGo.id);
+      const partnerStripes = getSeasonFlagStripes(partnerSeason.id);
+      const makeGrad = (arr) => {
+        const p = 100 / arr.length;
+        return `linear-gradient(180deg, ${arr.map((c, i) => `${c} ${i * p}%, ${c} ${(i + 1) * p}%`).join(", ")})`;
+      };
+
+      const cheatPreview = cheater.swatches.slice(15, 23).map((sw) =>
+        `<div class="h-9 flex-1" style="background:${sw.hex}" title="${sw.name} (${sw.hex})"></div>`
+      ).join("");
+      const noGoPreview = noGo.swatches.slice(15, 23).map((sw) =>
+        `<div class="h-9 flex-1" style="background:${sw.hex}" title="${sw.name} (${sw.hex})"></div>`
+      ).join("");
+
+      container.innerHTML = `
+        <!-- Top Reveal Banner -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)]">🔔 ${activeProf.name}'s Official 16-Season Blueprint</span>
+              <h2 class="text-xl sm:text-2xl font-bold mt-2">${s.name}</h2>
+              <p class="text-xs text-[var(--muted-foreground)] mt-0.5">${s.undertone} · Value: ${s.value} · Chroma: ${s.chroma}</p>
+              <p class="text-xs mt-1">${s.skinType}</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <select id="selReportSeasonSwitch" class="text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]">
+                ${SEASON_ORDER.map((id) => `<option value="${id}" ${id === s.id ? "selected" : ""}>Switch Season: ${SEASONS[id].name}</option>`).join("")}
+              </select>
+              <button id="btnShareSingleProfile" type="button" class="text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)]">📲 Send My Profile to Partner</button>
+              <button id="btnDownloadMarkdown" type="button" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">Download Report (.md)</button>
+            </div>
+          </div>
+
+          <!-- Side-by-Side Proof: Iconic Harmony vs. No-Go Clash -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+            <div class="rounded-xl overflow-hidden border border-[var(--border)]">
+              <div class="px-3 py-2 text-xs font-bold border-b border-[var(--border)] flex justify-between">
+                <span>✅ YOUR ICONIC HARMONY: ${s.name}</span>
+                <span class="text-[var(--muted-foreground)]">Face comes forward first</span>
+              </div>
+              <div class="munsell-gray p-4 flex justify-center">
+                <div class="w-full max-w-[320px] h-[250px] rounded-xl flex items-center justify-center border border-black/15" style="background:${makeGrad(heroStripes)}">
+                  ${state.cutoutDataUrl ? `<img src="${state.cutoutDataUrl}" class="max-h-[200px] max-w-[200px] object-contain drop-shadow-sm" alt="" />` : ""}
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-xl overflow-hidden border border-[var(--border)]">
+              <div class="px-3 py-2 text-xs font-bold border-b border-[var(--border)] flex justify-between">
+                <span>🚫 YOUR NO-GO PALETTE™: ${noGo.name}</span>
+                <span class="text-[var(--muted-foreground)]">Furthest across all 3 Munsell axes</span>
+              </div>
+              <div class="munsell-gray p-4 flex justify-center">
+                <div class="w-full max-w-[320px] h-[250px] rounded-xl flex items-center justify-center border border-black/15" style="background:${makeGrad(noGoStripes)}">
+                  ${state.cutoutDataUrl ? `<img src="${state.cutoutDataUrl}" class="max-h-[200px] max-w-[200px] object-contain drop-shadow-sm" alt="" />` : ""}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Core Investment Anchors & Executive Colors -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+            <h3 class="text-sm font-bold">4 Core Capsule Investment Anchors</h3>
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <div class="p-2.5 rounded-lg border border-[var(--border)]"><span class="text-[var(--muted-foreground)] block">1. Best White / Bridal Hue</span><strong>${s.anchors.white}</strong></div>
+              <div class="p-2.5 rounded-lg border border-[var(--border)]"><span class="text-[var(--muted-foreground)] block">2. Better-Than-Black Neutral</span><strong>${s.anchors.darkNeutral}</strong></div>
+              <div class="p-2.5 rounded-lg border border-[var(--border)]"><span class="text-[var(--muted-foreground)] block">3. Eye-Enhancing Hue</span><strong>${s.anchors.eyeEnhancer}</strong></div>
+              <div class="p-2.5 rounded-lg border border-[var(--border)]"><span class="text-[var(--muted-foreground)] block">4. Signature Pop Color</span><strong>${s.anchors.pop}</strong></div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] text-xs">
+              <strong>2 Executive Power Colors:</strong> ${s.executive.join(" + ")}<br/>
+              <span class="opacity-80"><strong>Outfit Grounding Rule:</strong> ${s.groundingRule}</span>
+            </div>
+          </div>
+
+          <!-- Priority #1: Season to Salon Hair Prescription -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5 text-xs">
+            <h3 class="text-sm font-bold">Priority #1 · Season-to-Salon Hair Prescription</h3>
+            <p class="text-[var(--muted-foreground)]">Hair frames the face 24/7. If hair temperature or depth is off, you will misdiagnose your clothes and makeup.</p>
+            <div><strong>Golden Rule:</strong> ${s.hairGuide.rule}</div>
+            <div><strong>What to Ask Your Stylist For:</strong> ${s.hairGuide.askFor}</div>
+            <div><strong>What to Strictly Avoid:</strong> ${s.hairGuide.avoid}</div>
+            <div><strong>Natural Gray / Silver Harmony:</strong> ${s.hairGuide.grayTransition}</div>
+          </div>
+        </div>
+
+        <!-- Priority #2 Makeup & Metals + Cheater/No-Go -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5 text-xs">
+            <h3 class="text-sm font-bold">Priority #2 · Makeup, Foundation &amp; Metals</h3>
+            <div><strong>Best Jewelry Metals:</strong> ${s.metals}</div>
+            <div><strong>Pinch-Flush Blush Shades:</strong> ${s.makeupGuide.blush}</div>
+            <div><strong>Iconic Lipstick Family:</strong> ${s.makeupGuide.lipstick}</div>
+            <div><strong>Prints &amp; Textures:</strong> ${s.makeupGuide.prints}</div>
+            <div class="p-2.5 rounded-lg border border-[var(--border)] text-[var(--muted-foreground)]">
+              <strong>10-Minute Jawline Foundation Rule (Overtone Bridge):</strong> Swipe 3 shades connecting lower cheek to neck, wait 10 minutes for oxidation, and check in indirect window daylight.
+            </div>
+          </div>
+
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 text-xs">
+            <h3 class="text-sm font-bold">Cheater Palette™ vs. No-Go Palette™ &amp; 6-Month Closet Rule</h3>
+            <div class="space-y-1">
+              <div><strong>Cheater Palette™ (Wardrobe-Only Borrowing): ${cheater.name}</strong> — Safe when bending rules in clothing (keep hair &amp; makeup strictly in ${s.name}).</div>
+              <div class="flex rounded-lg overflow-hidden border border-black/15">${cheatPreview}</div>
+            </div>
+            <div class="space-y-1">
+              <div><strong>No-Go Palette™ (Fights You Most): ${noGo.name}</strong> — Keep away from your neckline or buffer with an on-palette scarf &amp; lip.</div>
+              <div class="flex rounded-lg overflow-hidden border border-black/15">${noGoPreview}</div>
+            </div>
+            <div class="text-[var(--muted-foreground)]">
+              <strong>6-Month Closet Quarantine:</strong> Do not purge today. Slide out-of-palette clothes and jewelry to one end of your closet for 6 months. Keep beloved pieces you still wear; sell or donate anything untouched after 6 months.
+            </div>
+          </div>
+        </div>
+
+        <!-- Duo / Household Palette Coordination Matcher -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold">Duo &amp; Household Palette Harmony Matcher</h3>
+              <p class="text-[var(--muted-foreground)]">Coordinate event outfits, portraits, and shared spaces between two saved profiles (inspired by Bentley's NYT couples coordination framework).</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="font-semibold">Compare ${activeProf.name} (${s.name}) with:</span>
+              <select id="selDuoPartner" class="text-xs font-semibold px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]">
+                ${Object.values(profilesMap).map((p) => `<option value="${p.id}" ${p.id === partnerProf.id ? "selected" : ""}>${p.name} (${SEASONS[p.lockedSeason || "cool_summer"].name})</option>`).join("")}
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-stretch">
+            <div class="md:col-span-5 grid grid-cols-2 gap-2 munsell-gray p-3 rounded-xl">
+              <div class="rounded-lg p-2 flex flex-col items-center justify-center h-36 border border-black/15" style="background:${makeGrad(heroStripes)}">
+                ${state.cutoutDataUrl ? `<img src="${state.cutoutDataUrl}" class="max-h-24 object-contain drop-shadow-sm" alt="" />` : ""}
+                <span class="mt-1 px-2 py-0.5 rounded bg-black/55 text-white font-bold">${activeProf.name}: ${s.name}</span>
+              </div>
+              <div class="rounded-lg p-2 flex flex-col items-center justify-center h-36 border border-black/15" style="background:${makeGrad(partnerStripes)}">
+                ${partnerProf.cutoutDataUrl ? `<img src="${partnerProf.cutoutDataUrl}" class="max-h-24 object-contain drop-shadow-sm" alt="" />` : `<span class="text-white/80 text-center px-2">No photo saved for ${partnerProf.name} yet</span>`}
+                <span class="mt-1 px-2 py-0.5 rounded bg-black/55 text-white font-bold">${partnerProf.name}: ${partnerSeason.name}</span>
+              </div>
+            </div>
+
+            <div class="md:col-span-7 p-3 rounded-xl border border-[var(--border)] space-y-2">
+              <div class="font-bold">Top Shared &amp; Complementary Bridge Shades (Flatter Both Side-by-Side in Photos):</div>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+                ${sharedBridges.map((pair) => `
+                  <div class="p-2 rounded-lg border border-[var(--border)] space-y-1">
+                    <div class="flex h-7 rounded overflow-hidden border border-black/15">
+                      <div class="flex-1" style="background:${pair.a.hex}" title="${activeProf.name}: ${pair.a.name}"></div>
+                      <div class="flex-1" style="background:${pair.b.hex}" title="${partnerProf.name}: ${pair.b.name}"></div>
+                    </div>
+                    <div class="truncate font-semibold">${pair.a.name}</div>
+                    <div class="truncate text-[var(--muted-foreground)]">↔ ${pair.b.name}</div>
+                  </div>
+                `).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("selDuoPartner").onchange = (e) => {
+        duoPartnerProfileId = e.target.value;
+        saveState();
+        renderBlueprintReport();
+      };
+
+      document.getElementById("selReportSeasonSwitch").onchange = (e) => {
+        state.lockedSeason = e.target.value;
+        state.passportSeason = e.target.value;
+        updateHeaderBadge();
+        saveState();
+        renderBlueprintReport();
+      };
+
+      document.getElementById("btnDownloadMarkdown").onclick = () => downloadMarkdownBlueprint(s);
+      document.getElementById("btnShareSingleProfile").onclick = async () => {
+        syncStateIntoActiveProfile();
+        const curProf = profilesMap[activeProfileId];
+        if (!curProf) return;
+        const payload = {
+          version: 2,
+          exportedAt: new Date().toISOString(),
+          activeProfileId,
+          profiles: { [activeProfileId]: curProf }
+        };
+        const jsonStr = JSON.stringify(payload, null, 2);
+        const fileName = `${curProf.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-color-profile.json`;
+        const file = new File([jsonStr], fileName, { type: "application/json" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          try {
+            await navigator.share({
+              title: `${curProf.name}'s 16-Season Color Profile (${s.name})`,
+              text: `Here is my Drape Studio profile (${s.name}) — tap Import (.json) in Drape Studio to compare our palettes!`,
+              files: [file]
+            });
+            return;
+          } catch (err) {}
+        }
+        const blob = new Blob([jsonStr], { type: "application/json;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = fileName;
+        a.click();
+      };
+    }
+
+    function downloadMarkdownBlueprint(s) {
+      const cheater = SEASONS[s.cheater];
+      const noGo = SEASONS[s.noGo];
+      const favList = s.swatches.filter((sw) => state.favorites[`${s.id}:${sw.hex}`]);
+      const md = [
+        `# Personal 16-Season Color Blueprint: ${s.name}`,
+        ``,
+        `- **Undertone:** ${s.undertone}`,
+        `- **Value:** ${s.value}`,
+        `- **Chroma / Intensity:** ${s.chroma}`,
+        `- **Skin Interaction:** ${s.skinType}`,
+        ``,
+        `## 4 Core Capsule Investment Anchors`,
+        `1. **Best White:** ${s.anchors.white}`,
+        `2. **Better-Than-Black Dark Neutral:** ${s.anchors.darkNeutral} (${s.betterThanBlack})`,
+        `3. **Eye-Enhancing Hue:** ${s.anchors.eyeEnhancer}`,
+        `4. **Signature Pop Color:** ${s.anchors.pop}`,
+        `- **Executive Power Pair:** ${s.executive.join(" + ")}`,
+        `- **Outfit Grounding Strategy:** ${s.groundingRule}`,
+        ``,
+        `## Season-to-Salon Hair Guide (Priority #1)`,
+        `- **Rule:** ${s.hairGuide.rule}`,
+        `- **Ask Your Stylist For:** ${s.hairGuide.askFor}`,
+        `- **Avoid:** ${s.hairGuide.avoid}`,
+        `- **Natural Gray Harmony:** ${s.hairGuide.grayTransition}`,
+        ``,
+        `## Makeup & Jewelry Metals (Priority #2)`,
+        `- **Metals:** ${s.metals}`,
+        `- **Blush:** ${s.makeupGuide.blush}`,
+        `- **Lipstick:** ${s.makeupGuide.lipstick}`,
+        `- **Prints & Patterns:** ${s.makeupGuide.prints}`,
+        ``,
+        `## Flexibility & Guardrails`,
+        `- **Cheater Palette (Wardrobe Only):** ${cheater.name}`,
+        `- **No-Go Palette (Polar Clash):** ${noGo.name}`,
+        favList.length ? `\n## Your Favorited Swatches\n` + favList.map((f) => `- **${f.name}** (\`${f.hex}\`) — ${f.category}`).join("\n") : ``,
+        `\n## Complete 40-Shade ${s.name} Palette`,
+        ...s.swatches.map((sw) => `- **${sw.name}** (\`${sw.hex}\`) [${sw.category}]`)
+      ].join("\n");
+
+      const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${s.id}-color-blueprint.md`;
+      a.click();
+    }
+
+    // =========================================================================
+    // 7. UI WIRING & NAVIGATION
+    // =========================================================================
+    function switchTab(tabId) {
+      state.activeTab = tabId;
+      document.querySelectorAll(".tab-panel").forEach((p) => p.classList.add("hidden"));
+      document.getElementById(`tab-${tabId}`).classList.remove("hidden");
+
+      document.querySelectorAll(".tab-btn").forEach((b) => {
+        const active = b.dataset.tab === tabId;
+        b.className = active
+          ? "tab-btn text-xs font-semibold px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]"
+          : "tab-btn text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border)] text-[var(--foreground)]";
+      });
+
+      if (tabId === "tournament") renderTournamentRound();
+      if (tabId === "passport") renderPassport();
+      if (tabId === "report") renderBlueprintReport();
+    }
+
+    function initControls() {
+      // Populate season dropdown
+      const sel = document.getElementById("selPassportSeason");
+      sel.innerHTML = SEASON_ORDER.map((id) => `<option value="${id}">${SEASONS[id].name} (${SEASONS[id].family})</option>`).join("");
+      sel.onchange = () => { state.passportSeason = sel.value; renderPassport(); };
+
+      // Main nav tabs
+      document.querySelectorAll(".tab-btn").forEach((b) => {
+        b.onclick = () => switchTab(b.dataset.tab);
+      });
+
+      // Uploads & Demo
+      document.getElementById("fileUploadTop").onchange = (e) => loadUserImageFile(e.target.files[0]);
+      document.getElementById("btnLoadDemo").onclick = () => {
+        state.wbGains = [1, 1, 1];
+        state.tempShift = 0;
+        state.expShift = 0;
+        generateDemoPortrait();
+      };
+
+      // White balance controls
+      document.getElementById("btnEyedropperWB").onclick = () => {
+        state.eyedropperActive = !state.eyedropperActive;
+        document.getElementById("btnEyedropperWB").textContent = state.eyedropperActive
+          ? "👆 Now Click Any White Paper / Sclera Pixel on the Canvas..."
+          : "🎯 Click to Pick White Reference on Photo";
+      };
+      document.getElementById("btnResetWB").onclick = () => {
+        state.wbGains = [1, 1, 1];
+        state.tempShift = 0;
+        state.expShift = 0;
+        document.getElementById("rngTemp").value = "0";
+        document.getElementById("rngExp").value = "0";
+        document.getElementById("lblTemp").textContent = "0";
+        document.getElementById("lblExp").textContent = "0";
+        document.getElementById("btnEyedropperWB").textContent = "🎯 Click to Pick White Reference on Photo";
+        renderStudioCanvas();
+      };
+      document.getElementById("rngTemp").oninput = (e) => {
+        state.tempShift = Number(e.target.value);
+        document.getElementById("lblTemp").textContent = state.tempShift;
+        renderStudioCanvas();
+      };
+      document.getElementById("rngExp").oninput = (e) => {
+        state.expShift = Number(e.target.value);
+        document.getElementById("lblExp").textContent = state.expShift;
+        renderStudioCanvas();
+      };
+
+      // Oval crop sliders
+      document.getElementById("chkOvalMask").onchange = (e) => {
+        state.ovalEnabled = e.target.checked;
+        renderStudioCanvas();
+      };
+      ["X", "Y", "W", "H"].forEach((axis) => {
+        const key = axis.toLowerCase();
+        document.getElementById(`rngOval${axis}`).oninput = (e) => {
+          state.oval[key] = Number(e.target.value);
+          document.getElementById(`lblOval${axis}`).textContent = state.oval[key] + "%";
+          renderStudioCanvas();
+        };
+      });
+
+      // Touch-up tools
+      document.querySelectorAll(".tool-mode-btn").forEach((b) => {
+        b.onclick = () => {
+          state.toolMode = b.dataset.tool;
+          state.eyedropperActive = false;
+          document.querySelectorAll(".tool-mode-btn").forEach((x) => {
+            x.className = x.dataset.tool === state.toolMode
+              ? "tool-mode-btn text-xs px-2.5 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium"
+              : "tool-mode-btn text-xs px-2.5 py-1 rounded border border-[var(--border)]";
+          });
+        };
+      });
+      document.getElementById("rngTol").oninput = (e) => {
+        state.wandTolerance = Number(e.target.value);
+        document.getElementById("lblTol").textContent = state.wandTolerance;
+      };
+      document.getElementById("rngBrush").oninput = (e) => {
+        state.brushSize = Number(e.target.value);
+        document.getElementById("lblBrush").textContent = state.brushSize + "px";
+      };
+      document.getElementById("btnUndoMask").onclick = () => {
+        if (maskUndoStack.length > 0) {
+          alphaMaskCtx.putImageData(maskUndoStack.pop(), 0, 0);
+          renderStudioCanvas();
+        }
+      };
+      document.getElementById("btnExportPng").onclick = () => {
+        if (!state.cutoutDataUrl) return;
+        const a = document.createElement("a");
+        a.href = state.cutoutDataUrl;
+        a.download = "drape-studio-face-cutout.png";
+        a.click();
+      };
+      document.getElementById("btnProceedTournament").onclick = () => switchTab("tournament");
+
+      // Tournament controls
+      document.querySelectorAll(".round-btn").forEach((b) => {
+        b.onclick = () => {
+          state.currentRound = Number(b.dataset.round);
+          state.matchupIdx = 0;
+          renderTournamentRound();
+        };
+      });
+      document.querySelectorAll(".gate-card").forEach((c) => {
+        c.onclick = () => {
+          state.hairGate = c.dataset.gate;
+          renderGateSummary();
+        };
+      });
+      document.getElementById("btnGoRound1").onclick = () => {
+        state.currentRound = 1;
+        state.matchupIdx = 0;
+        renderTournamentRound();
+      };
+
+      document.getElementById("btnToggleWhip").onclick = () => {
+        state.whipMode = !state.whipMode;
+        renderTournamentRound();
+      };
+      const flipWhip = () => {
+        state.whipSide = state.whipSide === "A" ? "B" : "A";
+        renderTournamentRound();
+      };
+      document.getElementById("btnWhipFlip").onclick = flipWhip;
+      document.getElementById("whipClickZone").onclick = flipWhip;
+      window.addEventListener("keydown", (e) => {
+        if (e.code === "Space" && state.activeTab === "tournament" && state.whipMode && state.currentRound > 0) {
+          e.preventDefault();
+          flipWhip();
+        }
+      });
+
+      document.getElementById("btnVoteA").onclick = () => {
+        const m = getCurrentMatchups()[state.matchupIdx];
+        if (m) recordMatchupVote(m.a.tag);
+      };
+      document.getElementById("btnVoteB").onclick = () => {
+        const m = getCurrentMatchups()[state.matchupIdx];
+        if (m) recordMatchupVote(m.b.tag);
+      };
+      document.getElementById("btnWhipVoteCurrent").onclick = () => {
+        const m = getCurrentMatchups()[state.matchupIdx];
+        if (m) recordMatchupVote(state.whipSide === "A" ? m.a.tag : m.b.tag);
+      };
+      document.getElementById("btnClearCCRS").onclick = () => {
+        state.ccrsChecks = {};
+        renderCCRSChecklist();
+      };
+      document.getElementById("btnNextRoundAction").onclick = (e) => {
+        if (state.currentRound === 1) {
+          state.currentRound = 2;
+          state.matchupIdx = 0;
+          renderTournamentRound();
+        } else if (state.currentRound === 2) {
+          state.currentRound = 3;
+          state.matchupIdx = 0;
+          renderTournamentRound();
+        } else if (state.currentRound === 3) {
+          const winner = e.currentTarget.dataset.winner || state.winningHome;
+          state.lockedSeason = winner;
+          state.passportSeason = winner;
+          updateHeaderBadge();
+          saveState();
+          switchTab("report");
+        }
+      };
+
+      // Passport controls
+      document.getElementById("btnLockThisSeason").onclick = () => {
+        state.lockedSeason = state.passportSeason;
+        updateHeaderBadge();
+        saveState();
+      };
+      document.getElementById("chkShowFaceOnSwatches").onchange = (e) => {
+        state.showFaceOnSwatches = e.target.checked;
+        saveState();
+        renderPassport();
+      };
+      document.getElementById("chkOnlyFavorites").onchange = (e) => {
+        state.onlyFavorites = e.target.checked;
+        renderPassport();
+      };
+
+      // Profile bar controls
+      document.getElementById("selActiveProfile").onchange = (e) => switchActiveProfile(e.target.value);
+
+      const editorWrap = document.getElementById("profileInlineEditor");
+      const inpName = document.getElementById("inpProfileName");
+      const openEditor = (mode, initialVal) => {
+        profileEditorMode = mode;
+        inpName.value = initialVal;
+        editorWrap.classList.remove("hidden");
+        editorWrap.classList.add("inline-flex");
+        inpName.focus();
+      };
+      const closeEditor = () => {
+        profileEditorMode = "";
+        editorWrap.classList.add("hidden");
+        editorWrap.classList.remove("inline-flex");
+      };
+
+      document.getElementById("btnShowNewProfile").onclick = () => openEditor("new", "");
+      document.getElementById("btnShowRenameProfile").onclick = () => {
+        const cur = profilesMap[activeProfileId];
+        openEditor("rename", cur ? cur.name : "");
+      };
+      document.getElementById("btnCancelProfileName").onclick = closeEditor;
+      document.getElementById("btnSaveProfileName").onclick = () => {
+        const clean = inpName.value.trim();
+        if (!clean) return;
+        if (profileEditorMode === "new") {
+          saveState();
+          const newId = "prof_" + Date.now();
+          profilesMap[newId] = createBlankProfile(newId, clean, "cool_summer");
+          activeProfileId = newId;
+          applyProfileToState(profilesMap[newId]);
+          state.rawSourceDataUrl = "";
+          state.cutoutDataUrl = "";
+          renderProfileSelector();
+          updateHeaderBadge();
+          generateDemoPortrait();
+          if (state.activeTab !== "studio") switchTab(state.activeTab);
+          saveState();
+        } else if (profileEditorMode === "rename" && profilesMap[activeProfileId]) {
+          profilesMap[activeProfileId].name = clean;
+          renderProfileSelector();
+          updateHeaderBadge();
+          if (state.activeTab === "report") renderBlueprintReport();
+          saveState();
+        }
+        closeEditor();
+      };
+      inpName.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") document.getElementById("btnSaveProfileName").click();
+        if (e.key === "Escape") closeEditor();
+      });
+
+      document.getElementById("btnDeleteProfile").onclick = async () => {
+        const keys = Object.keys(profilesMap);
+        if (keys.length <= 1) return;
+        const toDelete = activeProfileId;
+        delete profilesMap[toDelete];
+        await idbDeleteProfile(toDelete);
+        activeProfileId = Object.keys(profilesMap)[0];
+        applyProfileToState(profilesMap[activeProfileId]);
+        renderProfileSelector();
+        updateHeaderBadge();
+        restoreCanvasForCurrentProfile();
+        if (state.activeTab !== "studio") switchTab(state.activeTab);
+        saveState();
+      };
+
+      document.getElementById("btnExportProfilesJson").onclick = () => {
+        syncStateIntoActiveProfile();
+        const payload = {
+          version: 2,
+          exportedAt: new Date().toISOString(),
+          activeProfileId,
+          profiles: profilesMap
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "drape-studio-profiles-backup.json";
+        a.click();
+      };
+
+      document.getElementById("fileImportProfilesJson").onchange = (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = async (ev) => {
+          try {
+            const parsed = JSON.parse(ev.target.result);
+            if (parsed && parsed.profiles) {
+              for (const [id, prof] of Object.entries(parsed.profiles)) {
+                profilesMap[id] = Object.assign(createBlankProfile(id, prof.name || id), prof);
+                await idbPutProfile(profilesMap[id]);
+              }
+              if (parsed.activeProfileId && profilesMap[parsed.activeProfileId]) {
+                activeProfileId = parsed.activeProfileId;
+              }
+              applyProfileToState(profilesMap[activeProfileId]);
+              renderProfileSelector();
+              updateHeaderBadge();
+              restoreCanvasForCurrentProfile();
+              if (state.activeTab !== "studio") switchTab(state.activeTab);
+              saveState();
+            }
+          } catch (err) {}
+        };
+        reader.readAsText(file);
+      };
+
+      // Fitting-Room Modal controls
+      document.getElementById("btnModalClose").onclick = () => {
+        const modal = document.getElementById("fittingRoomModal");
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      };
+      document.getElementById("btnModalToggleFace").onclick = () => {
+        const img = document.getElementById("modalCutoutImg");
+        img.style.display = img.style.display === "none" ? "block" : "none";
+      };
+      document.getElementById("btnModalFav").onclick = () => {
+        if (!currentModalSwatch) return;
+        const { season, sw } = currentModalSwatch;
+        const favKey = `${season.id}:${sw.hex}`;
+        if (state.favorites[favKey]) delete state.favorites[favKey];
+        else state.favorites[favKey] = true;
+        document.getElementById("btnModalFav").textContent = state.favorites[favKey] ? "♥ Favorited" : "♡ Favorite";
+        saveState();
+        renderPassport();
+      };
+    }
+
+    // Boot (Async IndexedDB + localStorage Multi-Profile Hydration)
+    (async function bootApp() {
+      initControls();
+      renderCCRSChecklist();
+      await loadSavedStateAsync();
+      renderProfileSelector();
+      updateHeaderBadge();
+      restoreCanvasForCurrentProfile();
+    })();
+  
+    // Optional Offline PWA Service Worker (activates over http/https; gracefully skipped on file://)
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+  </script>
+</body>
+</html>
