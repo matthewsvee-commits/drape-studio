@@ -1397,7 +1397,8 @@
 
     let profilesMap = {
       matt: createBlankProfile("matt", "Matt", "deep_autumn"),
-      wander: createBlankProfile("wander", "Wander", "deep_winter")
+      wander: createBlankProfile("wander", "Wander", "deep_winter"),
+      blanca: createBlankProfile("blanca", "Blanca", "true_autumn")
     };
     let activeProfileId = "matt";
     let duoPartnerProfileId = "wander";
@@ -1585,14 +1586,33 @@
         }
       }
 
+      // Ensure built-in household/family slots always exist even if hydrating from an earlier cache
+      const builtinDefaults = [
+        ["matt", "Matt", "deep_autumn"],
+        ["wander", "Wander", "deep_winter"],
+        ["blanca", "Blanca", "true_autumn"]
+      ];
+      for (const [bId, bName, bSeason] of builtinDefaults) {
+        if (!profilesMap[bId]) {
+          profilesMap[bId] = createBlankProfile(bId, bName, bSeason);
+          await idbPutProfile(profilesMap[bId]);
+        }
+      }
+
       if (!profilesMap[activeProfileId]) {
         activeProfileId = Object.keys(profilesMap)[0];
       }
-      // Support ?profile=wander (or #wander) deep link so shared URLs open directly on that person's slot
+      // Support ?profile=blanca / ?profile=wander (or #blanca) deep link, auto-creating slot if new
       try {
         const params = new URLSearchParams(window.location.search);
-        const reqProf = (params.get("profile") || params.get("p") || window.location.hash.replace("#", "")).trim().toLowerCase();
-        if (reqProf && profilesMap[reqProf]) {
+        const rawReq = (params.get("profile") || params.get("p") || window.location.hash.replace("#", "")).trim();
+        const reqProf = rawReq.toLowerCase().replace(/[^a-z0-9_-]+/g, "");
+        if (reqProf) {
+          if (!profilesMap[reqProf]) {
+            const display = rawReq.charAt(0).toUpperCase() + rawReq.slice(1);
+            profilesMap[reqProf] = createBlankProfile(reqProf, display, "cool_summer");
+            await idbPutProfile(profilesMap[reqProf]);
+          }
           activeProfileId = reqProf;
         }
       } catch (e) {}
